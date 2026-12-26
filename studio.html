@@ -110,6 +110,39 @@ footer .fr{text-align:right;font-size:12px;text-transform:none}
  .what ul{margin-top:40px}.ct .c{justify-self:center;margin-top:50px}.sl button{top:auto;bottom:50px}.sl .pv{left:20px}.sl .nx{right:20px}footer{flex-direction:column}footer .fr{text-align:left}
 }
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.mq div{animation:none}html{scroll-behavior:auto}}
+
+/* RIOT-style: donkere pagina, papierachtige bladen */
+:root{--cr:#efe9e1;--br:#5a3a32;--bl:#c9d8e8;--dk:#1b1718;--cn:"Archivo Narrow","Arial Narrow","Liberation Sans Narrow",Impact,sans-serif}
+body{background:var(--dk);color:var(--cr)}
+.wm{color:#efe9e1}.wm b{font:700 clamp(54px,9vw,132px)/.86 var(--cn);text-transform:uppercase;letter-spacing:-.01em}
+.wm span{font:600 clamp(12px,1.3vw,18px)/1 Syne,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.strip img{filter:blur(9px) brightness(.8)}
+.intro{background:none;margin:14px 14px 0;padding:0;gap:14px;grid-template-columns:1.05fr .95fr}
+.intro .l{background:var(--cr);color:var(--dk);padding:110px 5vw 100px}
+.intro .r{background:var(--br);color:var(--cr);padding:110px 4vw 100px;display:flex;align-items:flex-end}
+.intro .r p{color:#eadfd6}
+.intro .l p{font-family:var(--cn);font-weight:500;text-transform:uppercase;letter-spacing:0;font-size:clamp(22px,2.4vw,34px);line-height:1.12}
+.what{padding:110px 4vw 120px}
+.what h2,.pf h2{font:700 clamp(28px,3.4vw,48px)/1 var(--cn);text-transform:uppercase;color:var(--cr)}
+.what .ph{padding:10px;background:var(--cr);transform:rotate(-1.2deg)}
+.what ul{color:var(--cr);font-size:13px}.what .ul{color:#e8c7ce}
+.what ul li{border-bottom:1px solid #3a3335;padding:11px 0;line-height:1.2}
+.ab{margin-top:0}
+.pf{padding:70px 14px 130px}
+.pj{padding:0 14px;margin-bottom:34px}
+.pj .in2{background:var(--cr);padding:10px 10px 12px;color:var(--dk)}
+.pj:nth-child(3n+2) .in2{background:var(--bl)}.pj:nth-child(4n) .in2{background:var(--br);color:var(--cr)}
+.pj span{color:inherit;margin-top:10px;font-weight:600}.pj:hover span{color:var(--bd)}
+.pj:nth-child(4n):hover span{color:#fff}
+.sl{background:var(--bl);color:var(--dk);margin:0 14px}
+.sl .q{font-family:var(--cn);font-size:clamp(22px,2.6vw,38px);line-height:1.15;text-transform:uppercase;font-weight:500}
+.sl .dots i{background:#9fb4c9}
+.mq span{color:var(--cr)}
+.ct input,.ct textarea{color:var(--cr);border-bottom-color:#6b6264}.ct label,.ct .s{color:#b8adae}.ct h3{color:var(--cr)}.ct button{color:#e8c7ce}
+.ct .c{border-radius:0;padding:10px;background:var(--cr);aspect-ratio:4/5;width:min(100%,440px);transform:rotate(1.2deg)}
+.ct .c img{object-position:center 25%}
+footer{color:var(--cr)}footer b{color:#e8c7ce;font:700 44px/.9 var(--cn);text-transform:uppercase;letter-spacing:0}
+#mb{color:#fff}
 </style>
 </head>
 <body>
@@ -149,7 +182,7 @@ var st=document.getElementById('strip');M.top.forEach(function(x,i){var f=el('i'
 var mo=document.getElementById('mos');M.rows.forEach(function(r,ri){var d=el('div','mr');r.forEach(function(x,i){var a=el('a','rv');a.href='#werk';a.style.setProperty('--r',x[1]);a.style.setProperty('--d',i*.08+'s');a.innerHTML='<img loading="lazy" src="img/'+x[0]+'.jpg" alt="">';d.appendChild(a)});mo.appendChild(d)});
 // portfolio masonry (3 kolommen, kortste kolom eerst)
 var cl=document.getElementById('cl'),cols=[el('div'),el('div'),el('div')],hs=[0,0,0],n=innerWidth<900?1:3;if(n===1)cols=[cols[0]];cols.forEach(function(c){cl.appendChild(c)});
-PJ.forEach(function(p,i){var k=hs.indexOf(Math.min.apply(null,hs.slice(0,cols.length)));var a=el('a','pj rv');a.href='project.html?id='+p[0];a.style.setProperty('--d',(i%3)*.08+'s');a.innerHTML='<div class="im"><img loading="lazy" src="img/'+p[2]+'.jpg" alt="" style="aspect-ratio:'+p[3]+'"></div><span>'+p[1]+'</span>';cols[k].appendChild(a);hs[k]+=1/p[3]+.12});
+PJ.forEach(function(p,i){var k=hs.indexOf(Math.min.apply(null,hs.slice(0,cols.length)));var a=el('a','pj rv');a.href='project.html?id='+p[0];a.style.setProperty('--d',(i%3)*.08+'s');a.innerHTML='<div class="in2"><div class="im"><img loading="lazy" src="img/'+p[2]+'.jpg" alt="" style="aspect-ratio:'+p[3]+'"></div><span>'+p[1]+'</span></div>';cols[k].appendChild(a);hs[k]+=1/p[3]+.12});
 // reveal
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08,rootMargin:'0px 0px -4% 0px'});
 document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
