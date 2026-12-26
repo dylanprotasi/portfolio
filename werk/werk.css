@@ -192,3 +192,14 @@ a.ph:hover .kijk,a.ph:focus-visible .kijk{opacity:1;transform:translate(-50%,0)}
 .t-pinko .blk.plaster{--bij:#fff}.t-pinko .prt.film{background:#f0107f}.t-pinko .prt.film figcaption{color:#fff}.t-pinko .blk.plaster .tape.li{background:#f0107f}.tm.t-pinko .krt.kpi>div{background:#0a0a0a;color:#fff}.tm.t-pinko .krt.kpi b{color:#ff4aa5}
 .tm.t-pinko .krt.vs>div:first-child{background:#d8006f;color:#fff}.tm.t-pinko .krt.vs>div:first-child b{color:#fff}
 @media(max-width:760px){.t-lipton .sc{background-image:radial-gradient(circle at 60% 72%,#ffcb00 0 46vw,transparent 46.3vw),url(../img/tex/wit.jpg)}}
+
+/* video groot */
+.vergroot{position:absolute;z-index:3;top:max(16px,1.4vw);right:max(16px,1.4vw);display:flex;align-items:center;gap:.5em;border:0;cursor:pointer;background:var(--acc);color:var(--accink);font:400 13px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;text-transform:uppercase;padding:.75em .9em}
+.vergroot svg{width:1em;height:1em}.vergroot:hover{background:#fff;color:#111}.t-kinepolis .vergroot{top:max(30px,2.5vw)}
+.groot{border:0;margin:auto;padding:0;background:none;color:#fff;max-width:none;max-height:none;width:100vw;height:100dvh;overflow:hidden}
+.groot[open]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}.groot::backdrop{background:rgba(12,10,11,.93)}
+.groot video{width:min(92vw,calc(84dvh*var(--r,1)));height:auto;max-height:84dvh;background:#000;object-fit:contain}
+.groot p{font-size:14px;text-transform:uppercase;white-space:pre}
+.groot button{position:absolute;border:0;cursor:pointer;background:var(--acc);color:var(--accink);font:400 15px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;text-transform:uppercase;min-height:46px;padding:0 16px}.groot button:hover{background:#fff;color:#111}
+.groot .x{right:18px;top:18px}.groot .pv,.groot .nx{top:50%;margin-top:-26px;width:52px;height:52px;padding:0;font-size:20px}.groot .pv{left:18px}.groot .nx{right:18px}.groot.een .pv,.groot.een .nx{display:none}
+@media(max-width:760px){.groot video{max-height:76dvh;width:min(100vw,calc(76dvh*var(--r,1)))}.groot .pv,.groot .nx{top:auto;bottom:14px;margin:0}.groot .x{top:10px;right:10px}.vergroot{font-size:12px}}
