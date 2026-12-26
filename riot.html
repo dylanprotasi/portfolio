@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dylan Protasi | Portfolio</title>
+<meta name="description" content="Portfolio van Dylan Protasi: graphic designer, art director en marketing, sterk met AI en met een passie voor pers in de modeindustrie.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cr:#f1ece4;--br:#5a3a32;--bl:#c6d6e6;--bd:#6b1226;--ink:#1a1617;--bg:#e6e1da;--cn:"Archivo Narrow","Arial Narrow","Liberation Sans Narrow",Impact,sans-serif;--sn:Inter,system-ui,"Helvetica Neue",Arial,sans-serif;--ez:cubic-bezier(.16,.84,.24,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--bg);color:var(--ink);font:400 12px/1.5 var(--sn);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+/* nav */
+nav.t{position:fixed;z-index:40;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:20px 30px;pointer-events:none;mix-blend-mode:difference;color:#fff;font:500 12px var(--sn);text-transform:uppercase}
+nav.t a{pointer-events:auto}nav.t div{display:flex;gap:22px}
+/* hero: split */
+.hero{display:grid;grid-template-columns:1fr 1fr;height:100vh;min-height:620px;background:#fff}
+.hero .ph{position:relative;overflow:hidden}
+.hero .ph>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%;transition:opacity .6s}
+.hero .th{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);display:flex;gap:10px;align-items:flex-end}
+.hero .th button{border:2px solid #fff;padding:0;background:none;width:46px;height:60px;overflow:hidden;cursor:pointer;opacity:.85;transition:all .4s var(--ez)}
+.hero .th button.on{width:62px;height:82px;opacity:1}
+.hero .th img{width:100%;height:100%;object-fit:cover}
+.hero .rt{display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:110px 40px 40px;text-align:center}
+.hero h1{font:600 clamp(48px,7vw,104px)/.9 var(--cn);text-transform:uppercase;letter-spacing:-.01em}
+.hero .mid{position:relative;display:flex;align-items:flex-end;gap:12px}
+.hero .mid img{width:min(18vw,230px);aspect-ratio:4/5;object-fit:cover;border-radius:8px}
+.hero .mid span{writing-mode:vertical-rl;transform:rotate(180deg);color:var(--bd);font:600 10px var(--sn);letter-spacing:.06em;text-transform:uppercase}
+.hero .rt p{font:500 15px/1.3 var(--sn);max-width:30ch}
+/* spreads */
+.stage{padding:90px 3vw 40px}
+.lab{display:flex;justify-content:space-between;font:500 10px var(--sn);text-transform:uppercase;letter-spacing:.06em;padding:0 2px 10px;color:#6b6264}
+.sp{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-bottom:80px;box-shadow:0 30px 60px rgba(40,25,20,.22);background:#fff}
+.pg{position:relative;min-height:min(46vw,640px);padding:26px 28px;overflow:hidden}
+.pg.cr{background:var(--cr)}.pg.br{background:var(--br);color:var(--cr)}.pg.bl{background:var(--bl)}.pg.bd{background:var(--bd);color:#fff}
+.pg .hd{display:flex;justify-content:space-between;font:500 8.5px var(--sn);text-transform:uppercase;letter-spacing:.06em;opacity:.8}
+.pg .ft{position:absolute;left:28px;right:28px;bottom:18px;display:flex;justify-content:space-between;font:500 8.5px var(--sn);text-transform:uppercase;opacity:.7}
+.pg h2{font:600 clamp(34px,5vw,76px)/.9 var(--cn);text-transform:uppercase;letter-spacing:-.01em}
+.pg p{font-size:10.5px;line-height:1.55;max-width:34ch}
+.pg .ph{position:absolute;overflow:hidden;background:#d8d2c9}
+.pg .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ez)}
+.sp:hover .ph img{transform:scale(1.03)}
+.pg .btn{display:inline-block;margin-top:18px;font:600 10px var(--sn);text-transform:uppercase;letter-spacing:.06em;border-bottom:1px solid currentColor;padding-bottom:2px}
+.pg .tx{position:absolute}
+.pg .list{font:500 10px/1.9 var(--sn);text-transform:uppercase}
+/* layouts: positions in % */
+.A .p1{left:9%;top:14%;width:56%;height:62%}.A .p2{right:8%;bottom:12%;width:26%;height:34%}
+.A2 .tx{left:9%;top:16%;right:9%}.A2 .ph.p3{right:9%;bottom:11%;width:34%;height:30%}
+.B .p1{left:8%;top:15%;width:38%;height:34%}.B .p2{right:8%;top:15%;width:38%;height:34%}.B .tx{left:8%;bottom:14%;right:8%}
+.B2 .p1{left:12%;top:13%;width:76%;height:66%}.B2 .tx{left:12%;bottom:9%}
+.C .p1{left:50%;top:13%;width:46%;height:72%}.C .tx{left:9%;top:16%;width:40%}
+.C2 .p1{left:9%;top:14%;width:36%;height:56%}.C2 .p2{right:9%;top:24%;width:34%;height:46%}
+.sec{padding:20px 3vw 40px}
+.pg .big{font:600 clamp(44px,7vw,110px)/.86 var(--cn);text-transform:uppercase;letter-spacing:-.01em}
+.rv{opacity:0;transform:translateY(40px);transition:opacity 1s,transform 1.2s var(--ez)}.rv.in{opacity:1;transform:none}
+.end{padding:30px 3vw 60px;text-align:center}.end h3{font:600 clamp(40px,8vw,120px)/.9 var(--cn);text-transform:uppercase}.end a{display:inline-block;margin-top:14px;font:500 13px var(--sn);border-bottom:1px solid;padding-bottom:2px}
+.end small{display:block;margin-top:40px;font:500 10px var(--sn);text-transform:uppercase;color:#6b6264}
+@media(max-width:820px){.hero{grid-template-columns:1fr;height:auto}.hero .ph{height:78vh}.hero .rt{padding:60px 20px 50px;gap:30px}.hero .mid img{width:150px}.sp{grid-template-columns:1fr}.pg{min-height:130vw}nav.t div{gap:14px}.stage{padding-top:50px}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav class="t"><a href="#">Dylan Protasi</a><div><a href="#werk">Werk</a><a href="#over">Over</a><a href="#contact">Contact</a></div></nav>
+<section class="hero" id="top"><div class="ph" id="hp"><div class="th" id="th"></div></div>
+<div class="rt"><div></div><div style="display:flex;flex-direction:column;align-items:center;gap:36px"><h1>Graphic design<br>&amp; Art direction</h1><div class="mid"><span>Selected work</span><img id="mi" alt=""></div></div><p>Dylan Protasi, ook marketing, sterk met AI en met een passie voor pers in de modeindustrie</p></div></section>
+<main class="stage" id="werk"><div id="sps"></div></main>
+<div class="sec" id="over"><div class="lab"><span>Over Dylan</span><span>Pagina 22</span></div>
+<div class="sp rv"><div class="pg cr C2"><div class="hd"><span>Over mij</span><span>Liedekerke</span></div><div class="ph p1"><img src="img/ab1.jpg" alt="Dylan Protasi" loading="lazy"></div><div class="ph p2"><img src="img/r4.jpg" alt="" loading="lazy"></div><div class="ft"><span>Dylan Protasi</span><span>22</span></div></div>
+<div class="pg br A2"><div class="hd"><span>Profiel</span><span>2026</span></div><div class="tx"><h2>Beeld,<br>concept &amp;<br>marketing</h2><p style="margin-top:22px">Dylan studeerde Media &amp; Entertainment Business aan Thomas More en volgt nu Communicatie met afstudeerrichting PR &amp; Reputation Management. Hij noemt zichzelf graphic designer, art director en marketeer, sterk met artificiële intelligentie, met een passie voor pers in de modeindustrie.</p></div><ul class="list tx" style="left:9%;bottom:12%;list-style:none"><li>Grafisch ontwerp</li><li>Art direction</li><li>Campagnebeelden met AI</li><li>Marketing en social media</li></ul><div class="ft"><span>Hampton Bays / Kinepolis</span><span>23</span></div></div></div></div>
+<section class="end" id="contact"><h3>Laten we praten</h3><a href="mailto:dylan.protasi@gmail.com">dylan.protasi@gmail.com</a><small>Fictieve campagnes zijn conceptwerk zonder commerciële intentie. © 2026 Dylan Protasi</small></section>
+<script>
+(function(){
+var P=[
+['kinepolis','Kinepolis Film Distribution','Stage / marketingassistent','2026','Trailers en teasers monteren, quizzes ontwerpen en de campagne voor Backrooms grotendeels op me nemen.',['dwq','brq','lhq'],'A','br'],
+['hampton','Hampton Bays','Stage / volledige marketing','2026','Geen marketingafdeling, dus alles zelf: Meta Ads, contentshoots, grafisch ontwerp en AI-beeld.',['m2','m1','m3'],'B','bl'],
+['pinko','Pinko','Dagstage en eventconcept','2025','Een trunkshow in Brussel en The Fearless Confessional: een soft event waar klanten kiezen, confessen en data achterlaten.',['pks_p','pkt1','pkm'],'C','bd'],
+['ida','Ida Corner','Klantopdracht / naamlogo','2026','Een naamlogo in de vorm van een aardbei, met dikke vloeibare letters in burnt orange en baby blue.',['ic1','ic5','ic6'],'A','br'],
+['rhode','Rhode Peptide Lip Boost','Fictieve campagne','2026','Ruwe schoonheid voor mannen: een winterlook met natuurlijke imperfectie, volledig met AI.',['r6','r2','r3'],'B','cr'],
+['fifth','The Fifth','Eindwerk jaar 2 / magazine','2025','Een eigen magazine, van redactie tot lay-out.',['fifth-cover','fifth-cover'],'C','br'],
+['rhode-xmas','Rhode Christmas Edit','Fictieve campagne','2026','Peppermint glaze, gingerbread, sugar cookie en mulled wine: een feestelijke Rhode.',['xm1','xm2','xm3'],'A','bl'],
+['ioan','IOAN Sun Set 50','Fictieve campagne','2026','Grooming op een Mediterraans zwembaddek in golden hour, volledig met AI.',['adv','lig','spr'],'B','br'],
+['lipton','Lipton Ice Tea Sparkling','Schoolopdracht / carrousel','2026','Vijf Instagram-slides in het blauw en geel van Lipton, gemaakt in Photoshop.',['lp1','lp2','lp3'],'C','bd'],
+['disney','Disney Winter Village','Bachelorproef','2026','Een transmediaal retailconcept voor Maasmechelen Village met volledige businessstrategie.',['bn-disney','bn-disney'],'B','bl']];
+var h='<div class="lab"><span>Geselecteerd werk</span><span>Portfolio 2026</span></div>';
+// Serving Looks & Lunch als typografische spread
+h+='<div class="sp rv"><div class="pg bd"><div class="hd"><span>Nieuw</span><span>ELLE België</span></div><div class="tx" style="left:9%;top:18%"><div class="big">Serving<br>Looks<br>&amp; Lunch</div></div><div class="ft"><span>Carpool mukbang</span><span>01</span></div></div><div class="pg cr"><div class="hd"><span>Short form video</span><span>2026</span></div><div class="tx" style="left:9%;top:18%;right:9%"><h2>Een gast,<br>een auto,<br>een gerecht</h2><p style="margin-top:20px">Een nieuwe videorubriek voor ELLE België op basis van ELLE Eten, met rapper Freddie Konings als eerste gast. Samen met Keisha.</p><a class="btn" href="project.html?id=elle">Bekijk project</a></div><div class="ft"><span>Dylan en Keisha</span><span>02</span></div></div></div>';
+P.forEach(function(p,i){
+ var n=(i+1)*2+1,L=p[6],c=p[7],ims=p[5];
+ function ph(k,cl){return '<div class="ph '+cl+'"><img loading="lazy" src="img/'+k+'.jpg" alt=""></div>'}
+ var left,right;
+ var info='<div class="tx" style="left:9%;top:16%;right:9%"><h2>'+p[1].replace(/ /g,'<br>').replace(/<br>(&|Lip|Boost)/,' $1')+'</h2><p style="margin-top:18px">'+p[4]+'</p><a class="btn" href="project.html?id='+p[0]+'">Bekijk project</a></div><ul class="list tx" style="left:9%;bottom:12%;list-style:none"><li>'+p[2]+'</li><li>'+p[3]+'</li></ul>';
+ if(L==='A'){left='<div class="pg cr A"><div class="hd"><span>'+p[1]+'</span><span>'+p[3]+'</span></div>'+ph(ims[0],'p1')+ph(ims[1],'p2')+'<div class="ft"><span>Dylan Protasi</span><span>'+n+'</span></div></div>';right='<div class="pg '+c+'"><div class="hd"><span>Project '+String(i+1).padStart(2,'0')+'</span><span>Portfolio</span></div>'+info+'<div class="ft"><span>Showcase</span><span>'+(n+1)+'</span></div></div>'}
+ else if(L==='B'){left='<div class="pg '+c+' B"><div class="hd"><span>Project '+String(i+1).padStart(2,'0')+'</span><span>'+p[3]+'</span></div>'+ph(ims[0],'p1')+ph(ims[1],'p2')+'<div class="tx"><h2 style="font-size:clamp(28px,4vw,60px)">'+p[1]+'</h2><p style="margin-top:12px">'+p[2]+'</p><a class="btn" href="project.html?id='+p[0]+'">Bekijk project</a></div><div class="ft"><span>Dylan Protasi</span><span>'+n+'</span></div></div>';right='<div class="pg cr B2"><div class="hd"><span>'+p[1]+'</span><span>Portfolio</span></div>'+ph(ims[2]||ims[0],'p1')+'<div class="tx"><p>'+p[4]+'</p></div><div class="ft"><span>Showcase</span><span>'+(n+1)+'</span></div></div>'}
+ else{left='<div class="pg '+c+'"><div class="hd"><span>Project '+String(i+1).padStart(2,'0')+'</span><span>'+p[3]+'</span></div>'+info+'<div class="ft"><span>Dylan Protasi</span><span>'+n+'</span></div></div>';right='<div class="pg cr C"><div class="hd"><span>'+p[1]+'</span><span>Portfolio</span></div>'+ph(ims[0],'p1')+'<div class="tx"><p>'+p[2]+'</p></div><div class="ft"><span>Showcase</span><span>'+(n+1)+'</span></div></div>'}
+ h+='<div class="sp rv">'+left+right+'</div>'});
+document.getElementById('sps').innerHTML=h;
+// hero
+var H=['r6','xm1','m2','ic1','adv'],hp=document.getElementById('hp'),th=document.getElementById('th'),mi=document.getElementById('mi'),cur=0,ims=[];
+H.forEach(function(k,i){var im=new Image();im.src='img/'+k+'.jpg';im.alt='';if(i)im.style.opacity=0;hp.insertBefore(im,th);ims.push(im);var b=document.createElement('button');b.innerHTML='<img src="img/'+k+'.jpg" alt="">';b.onclick=function(){go(i)};th.appendChild(b)});
+function go(i){cur=i;ims.forEach(function(m,j){m.style.opacity=j===i?1:0});[].forEach.call(th.children,function(b,j){b.classList.toggle('on',j===i)});mi.src='img/'+H[i]+'.jpg'}
+go(0);setInterval(function(){go((cur+1)%H.length)},4200);
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});
+document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
