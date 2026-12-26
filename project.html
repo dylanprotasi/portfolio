@@ -129,6 +129,7 @@ h+='<div class="mq" aria-hidden="true"><div><span>Laten we praten</span><span>La
 document.getElementById('m').innerHTML=h;var tk='';for(var q=0;q<12;q++)tk+='<span>SERVING LOOKS &amp; LUNCH</span><span>/</span><span>GRAPHIC DESIGN, ART DIRECTION &amp; MARKETING</span><span>/</span>';document.getElementById('tk').innerHTML=tk;
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.05});
 document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
+if(/van=collage/.test(location.search))document.querySelectorAll('a[href^="magazine.html"],a[href^="project.html?id="]').forEach(function(a){var h=a.getAttribute('href');a.setAttribute('href',h.indexOf('magazine')===0?h.replace('magazine.html','collage.html'):h+'&van=collage')});
 })();
 </script>
 </body>

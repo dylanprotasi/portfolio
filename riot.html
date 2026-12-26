@@ -106,11 +106,11 @@ var P=[
 ['pinko','Pinko','Dagstage en eventconcept','2025','Een trunkshow in Brussel en The Fearless Confessional: een soft event waar klanten kiezen, confessen en data achterlaten.',['pks_p','pkt1','pkm'],'C','bd'],
 ['ida','Ida Corner','Klantopdracht / naamlogo','2026','Een naamlogo in de vorm van een aardbei, met dikke vloeibare letters in burnt orange en baby blue.',['ic1','ic5','ic6'],'A','br'],
 ['rhode','Rhode Peptide Lip Boost','Fictieve campagne','2026','Ruwe schoonheid voor mannen: een winterlook met natuurlijke imperfectie, volledig met AI.',['r6','r2','r3'],'B','cr'],
-['fifth','The Fifth','Eindwerk jaar 2 / magazine','2025','Een eigen magazine, van redactie tot lay-out.',['fifth-cover','r4'],'C','br'],
+['fifth','The Fifth','Eindwerk jaar 2 / magazine','2025','Een eigen magazine, van redactie tot lay-out.',['fifth-cover','fifth-cover'],'C','br'],
 ['rhode-xmas','Rhode Christmas Edit','Fictieve campagne','2026','Peppermint glaze, gingerbread, sugar cookie en mulled wine: een feestelijke Rhode.',['xm1','xm2','xm3'],'A','bl'],
 ['ioan','IOAN Sun Set 50','Fictieve campagne','2026','Grooming op een Mediterraans zwembaddek in golden hour, volledig met AI.',['adv','lig','spr'],'B','br'],
 ['lipton','Lipton Ice Tea Sparkling','Schoolopdracht / carrousel','2026','Vijf Instagram-slides in het blauw en geel van Lipton, gemaakt in Photoshop.',['lp1','lp2','lp3'],'C','bd'],
-['disney','Disney Winter Village','Bachelorproef','2026','Een transmediaal retailconcept voor Maasmechelen Village met volledige businessstrategie.',['bn-disney','ab2'],'B','bl']];
+['disney','Disney Winter Village','Bachelorproef','2026','Een transmediaal retailconcept voor Maasmechelen Village met volledige businessstrategie.',['bn-disney','bn-disney'],'B','bl']];
 var h='<div class="lab"><span>Geselecteerd werk</span><span>Portfolio 2026</span></div>';
 // Serving Looks & Lunch als typografische spread
 h+='<div class="sp rv"><div class="pg bd"><div class="hd"><span>Nieuw</span><span>ELLE België</span></div><div class="tx" style="left:9%;top:18%"><div class="big">Serving<br>Looks<br>&amp; Lunch</div></div><div class="ft"><span>Carpool mukbang</span><span>01</span></div></div><div class="pg cr"><div class="hd"><span>Short form video</span><span>2026</span></div><div class="tx" style="left:9%;top:18%;right:9%"><h2>Een gast,<br>een auto,<br>een gerecht</h2><p style="margin-top:20px">Een nieuwe videorubriek voor ELLE België op basis van ELLE Eten, met rapper Freddie Konings als eerste gast. Samen met Keisha.</p><a class="btn" href="project.html?id=elle">Bekijk project</a></div><div class="ft"><span>Dylan en Keisha</span><span>02</span></div></div></div>';
@@ -127,7 +127,7 @@ document.getElementById('sps').innerHTML=h;
 
 var PN=document.getElementById('pins'),cl=['','bl','','cr','bd','','bl','','cr','bd','','bl'];
 [['elle','Serving Looks & Lunch','ab2'],].concat(P.map(function(p){return [p[0],p[1],p[5][0]]})).forEach(function(p,i){PN.innerHTML+='<a class="pin '+cl[i%cl.length]+'" href="project.html?id='+p[0]+'"><img loading="lazy" src="img/'+p[2]+'.jpg" alt=""><span>'+p[1]+'</span></a>'});
-document.querySelectorAll('.sp').forEach(function(sp,i){var pg=sp.children[i%2];var n=document.createElement('div');n.className='note';n.style.cssText='left:'+(i%2?'auto':'6%')+';right:'+(i%2?'6%':'auto')+';top:'+(9+i%3*2)+'%;transform:rotate('+(i%2?2:-2)+'deg)';n.innerHTML=(i?'Project '+String(i).padStart(2,'0'):'Nieuw')+'<br>2026 / 16:00';sp.children[i%2?1:0].appendChild(n)});
+document.querySelectorAll('.sp').forEach(function(sp,i){var pg=sp.children[i%2];var n=document.createElement('div');n.className='note';n.style.cssText='left:'+(i%2?'auto':'6%')+';right:'+(i%2?'6%':'auto')+';top:'+(9+i%3*2)+'%;transform:rotate('+(i%2?2:-2)+'deg)';n.innerHTML=(i?'Project '+String(i).padStart(2,'0'):'Nieuw');sp.children[i%2?1:0].appendChild(n)});
 // hero
 var H=['r6','xm1','m2','ic1','adv'],hp=document.getElementById('hp'),th=document.getElementById('th'),mi=document.getElementById('mi'),cur=0,ims=[];
 H.forEach(function(k,i){var im=new Image();im.src='img/'+k+'.jpg';im.alt='';if(i)im.style.opacity=0;hp.insertBefore(im,th);ims.push(im);var b=document.createElement('button');b.innerHTML='<img src="img/'+k+'.jpg" alt="">';b.onclick=function(){go(i)};th.appendChild(b)});
