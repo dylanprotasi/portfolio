@@ -1,0 +1,1020 @@
+{
+"V": {
+"pks": "video/pks.mp4",
+"pkb": "video/pkb.mp4",
+"backrooms": "video/backrooms.mp4",
+"furious": "video/furious.mp4",
+"dw": "video/dw.mp4",
+"lh": "video/lh.mp4",
+"kang": "video/kang.mp4",
+"ts": "video/ts.mp4",
+"car": "video/car.mp4",
+"bb": "video/bb.mp4",
+"esc": "video/esc.mp4",
+"tv1": "video/tv1.mp4",
+"tv2": "video/tv2.mp4",
+"tv3": "video/tv3.mp4",
+"tv4": "video/tv4.mp4",
+"pk": "video/pk.mp4",
+"jn": "video/jn.mp4",
+"cs1": "video/cs1.mp4",
+"cs2": "video/cs2.mp4",
+"cs3": "video/cs3.mp4",
+"cs4": "video/cs4.mp4"
+},
+"I": {
+"ic5": "img/ic5.jpg",
+"ic6": "img/ic6.jpg",
+"ic1": "img/ic1.jpg",
+"ic2": "img/ic2.jpg",
+"ic3": "img/ic3.jpg",
+"ic4": "img/ic4.jpg",
+"vs1": "img/vs1.jpg",
+"vs2": "img/vs2.jpg",
+"vs3": "img/vs3.jpg",
+"xc1": "img/xc1.jpg",
+"xc2": "img/xc2.jpg",
+"xc3": "img/xc3.jpg",
+"xc4": "img/xc4.jpg",
+"xp1": "img/xp1.jpg",
+"xp2": "img/xp2.jpg",
+"xp3": "img/xp3.jpg",
+"xp4": "img/xp4.jpg",
+"xp5": "img/xp5.jpg",
+"xp6": "img/xp6.jpg",
+"xp7": "img/xp7.jpg",
+"xp8": "img/xp8.jpg",
+"xm1": "img/xm1.jpg",
+"xm2": "img/xm2.jpg",
+"xm3": "img/xm3.jpg",
+"xm4": "img/xm4.jpg",
+"xm5": "img/xm5.jpg",
+"xm6": "img/xm6.jpg",
+"xm7": "img/xm7.jpg",
+"xm8": "img/xm8.jpg",
+"rc1": "img/rc1.jpg",
+"rc2": "img/rc2.jpg",
+"rc3": "img/rc3.jpg",
+"eh": "img/elise-hb3.jpg",
+"pkm": "img/pkm.jpg",
+"pkt1": "img/pkt1.jpg",
+"pkt3": "img/pkt3.jpg",
+"dp1": "img/dp1.jpg",
+"lp1": "img/lp1.jpg",
+"lp2": "img/lp2.jpg",
+"lp3": "img/lp3.jpg",
+"lp4": "img/lp4.jpg",
+"lp5": "img/lp5.jpg",
+"dpk": "img/dpk.jpg",
+"dp2": "img/dp2.jpg",
+"dp3": "img/dp3.jpg",
+"ab1": "img/ab1.jpg",
+"ab2": "img/ab2.jpg",
+"dwq": "img/dwq.jpg",
+"brq": "img/brq.jpg",
+"lhq": "img/lhq.jpg",
+"r1": "img/r1.jpg",
+"r2": "img/r2.jpg",
+"r3": "img/r3.jpg",
+"r4": "img/r4.jpg",
+"r5": "img/r5.jpg",
+"r6": "img/r6.jpg",
+"m1": "img/m1.jpg",
+"m2": "img/m2.jpg",
+"m3": "img/m3.jpg",
+"s1": "img/s1.jpg",
+"s2": "img/s2.jpg",
+"s3": "img/s3.jpg",
+"s4": "img/s4.jpg",
+"ban": "img/ban.jpg",
+"lig": "img/lig.jpg",
+"pro": "img/pro.jpg",
+"spr": "img/spr.jpg",
+"adv": "img/adv.jpg",
+"tm": "img/tm.jpg"
+},
+"P": [
+{
+"id": "kinepolis",
+"t": "Kinepolis Film Distribution",
+"role": "Stage / Marketing Assistent",
+"yr": "2026",
+"tools": "Video-editing, grafisch ontwerp, Excel",
+"d": [
+"Tijdens mijn stage bij Kinepolis Film Distribution nam ik de rol van marketingassistent op me. Ik hield me vooral bezig met het monteren van trailers en teasers en het grafisch ontwerpen van quizzes.",
+"Daarnaast werkte ik aan contentkalenders, Excel, screening- en scriptanalyses en het bedenken van marketingcampagnes voor filmreleases. De campagne voor de film Backrooms nam ik grotendeels op mij."
+],
+"cta": null,
+"note": "",
+"blocks": [
+{
+"k": "h",
+"t": "Trailers en teasers"
+},
+{
+"k": "vids",
+"items": [
+[
+"dw",
+"Deep Water",
+1.778
+],
+[
+"furious",
+"The Furious",
+1
+],
+[
+"backrooms",
+"Backrooms",
+0.5625
+],
+[
+"kang",
+"Kangaroo",
+1.739
+],
+[
+"ts",
+"The Strangers",
+1
+],
+[
+"lh",
+"LifeHack",
+0.5625
+]
+]
+},
+{
+"k": "h",
+"t": "Quizzes"
+},
+{
+"k": "imgs",
+"items": [
+[
+"dwq",
+0.5625
+],
+[
+"brq",
+0.5625
+],
+[
+"lhq",
+0.5625
+]
+]
+}
+],
+"fic": false
+},
+{
+"id": "hampton",
+"t": "Hampton Bays",
+"role": "Stage / Belgisch modemerk",
+"yr": "2026",
+"tools": "Meta Ads, grafisch ontwerp, AI-beeld, shoots",
+"d": [
+"Tijdens mijn stage bij het Belgische modemerk Hampton Bays was ik verantwoordelijk voor de volledige marketing, omdat er geen aparte marketingafdeling was.",
+"Ik zorgde mee voor de sterke groei van het merk op sociale media en werkte aan grafisch ontwerp, Meta Ads, contentshoots en het creëren van beeldmateriaal met behulp van artificiële intelligentie."
+],
+"cta": null,
+"note": "",
+"blocks": [
+{
+"k": "h",
+"t": "AI-modellen",
+"p": "Drie AI-modellen voor Hampton Bays."
+},
+{
+"k": "imgs",
+"items": [
+[
+"m1",
+0.5581
+],
+[
+"m2",
+0.8
+],
+[
+"m3",
+0.5625
+]
+]
+},
+{
+"k": "h",
+"t": "Advertenties",
+"p": "Een carrousel-advertentie, de Black Beauty-collectie (een 1-aprilgrap) en een advertentie op de roltrap."
+},
+{
+"k": "vids",
+"items": [
+[
+"car",
+"Carrousel",
+0.8
+],
+[
+"bb",
+"Black Beauty, 1 april",
+0.5625
+],
+[
+"esc",
+"Roltrap",
+0.5625
+]
+]
+},
+{
+"k": "h",
+"t": "TV-aankondiging nieuwe zomercollectie",
+"p": "In deze volgorde: Spring/Summer loading, beelden van de kleding, de roltrap met ticket en als laatste First Drop Has Arrived."
+},
+{
+"k": "vids",
+"items": [
+[
+"tv1",
+"01 Loading",
+0.5625
+],
+[
+"tv2",
+"02 De collectie",
+0.5625
+],
+[
+"tv3",
+"03 Roltrap en ticket",
+0.5625
+],
+[
+"tv4",
+"04 First drop",
+0.5625
+]
+]
+},
+{
+"k": "h",
+"t": "Concept, opnames en montage",
+"p": "Video's die ik samen met de andere stagiair bedacht, filmde en monteerde."
+},
+{
+"k": "vids",
+"items": [
+[
+"pk",
+"Video 1",
+0.558
+],
+[
+"jn",
+"Video 2",
+0.5625
+]
+]
+},
+{
+"k": "h",
+"t": "Content shoot",
+"p": "Zelf bedacht, gefilmd en gemonteerd."
+},
+{
+"k": "vids",
+"items": [
+[
+"cs1",
+"Treinstation",
+0.5625
+],
+[
+"cs4",
+"Treinstation FW26",
+0.5646
+],
+[
+"cs2",
+"Keuken",
+0.5625
+],
+[
+"cs3",
+"Stoel",
+0.5625
+]
+]
+},
+{
+"k": "h",
+"t": "Advertentiereeks Strobloem",
+"p": "Sweater Weather (FW26) en de sweater in drie kleuren."
+},
+{
+"k": "imgs",
+"items": [
+[
+"s1",
+0.8
+],
+[
+"s2",
+0.8
+],
+[
+"s3",
+0.8
+],
+[
+"s4",
+0.8
+]
+]
+}
+],
+"fic": false
+},
+{
+"id": "pinko",
+"t": "PINKO",
+"role": "Dagstage / Eindopdracht Fashion Masterclass",
+"yr": "2025",
+"tools": "Contentcreatie, eventconcept, socialemediastrategie",
+"d": [
+"Voor PINKO deed ik twee dingen. In oktober 2025 liep ik een dagstage op een trunkshow in The Nine in Brussel, waar ik de content van de show opnam.",
+"Daarnaast bedacht ik als eindopdracht voor het vak Fashion Masterclass een soft event voor de PINKO-winkels in België en de outlet in Roermond: The Fearless Confessional."
+],
+"cta": null,
+"note": "",
+"blocks": [
+{
+"k": "h",
+"t": "Trunkshow in Brussel",
+"p": "Dagstage, oktober 2025. Een dag meegelopen op de trunkshow van PINKO in The Nine in Brussel. Ik nam de content van de show op: de modellen, de collectie en de sfeer."
+},
+{
+"k": "vids",
+"items": [
+[
+"pks",
+"De show",
+0.5625,
+"img/pks_p.jpg"
+],
+[
+"pkb",
+"Accessoires",
+0.5625,
+"img/pkb_p.jpg"
+]
+]
+},
+{
+"k": "imgs",
+"items": [
+[
+"pkt1",
+0.5625
+],
+[
+"pkt3",
+0.5625
+]
+]
+},
+{
+"k": "h",
+"t": "The Fearless Confessional",
+"p": "Eindopdracht Fashion Masterclass. De opdracht: een dag organiseren waarop meer dan 50 klanten deelnemen aan een “Style Clash” tussen twee lokale iconen of influencers, met een cateringbudget van maximaal 200 euro."
+},
+{
+"k": "p",
+"t": "Soft events zijn vaak vrijblijvend: een gratis drankje, maar geen data. Mijn concept maakt van de winkel een contentstudio. Klanten kiezen een kant, verdedigen hun look voor de camera en laten daarvoor hun e-mailadres achter."
+},
+{
+"k": "p",
+"t": "Ik werkte het uit tot een volledig dossier: concept, draaiboek, socialemediastrategie, budget en KPI’s, met de winkel in Antwerpen als voorbeeld. Het event is een concept en is niet uitgevoerd."
+},
+{
+"k": "h",
+"t": "Pick your side. Own your style.",
+"p": "De collectie wordt opgedeeld in twee kampen, elk samengesteld door een lokaal icoon. Klanten kiezen bij het binnenkomen een team en dragen de badge."
+},
+{
+"k": "vs",
+"a": [
+"Kamp A",
+"Glam & Bold",
+"Pailletten, goud, prints"
+],
+"b": [
+"Kamp B",
+"Chic & Sharp",
+"Tailoring, zwart-wit, leer"
+]
+},
+{
+"k": "p",
+"t": "In mijn uitwerking voor Antwerpen zijn de twee iconen gezichten uit The Real Housewives of Antwerp."
+},
+{
+"k": "imgs",
+"items": [
+[
+"pkm",
+1.3333
+]
+],
+"cap": "Met Melissa in de PINKO-winkel."
+},
+{
+"k": "h",
+"t": "Zo werkt het"
+},
+{
+"k": "cards",
+"items": [
+[
+"01 Kies je kant",
+"Elke klant kiest een team en krijgt een sticker. Die blijft zichtbaar op de outfit."
+],
+[
+"02 Confess here",
+"Een paskamer wordt een mini-studio: de Confessional Booth. Op de winkeltablet beantwoordt de klant één vraag: “Why does your look win?” De spiegelsticker “Confess Here” staat altijd in beeld."
+],
+[
+"03 Data gate",
+"Geen e-mailadres, geen video. Een externe hostess bedient de tablet, zodat het verkoopteam kan blijven verkopen. De video’s voeden daarna een “Battle”-poll op de winkelpagina."
+]
+]
+},
+{
+"k": "h",
+"t": "Draaiboek"
+},
+{
+"k": "steps",
+"items": [
+[
+"13:00",
+"Opbouw van de booth en de cateringhoek"
+],
+[
+"13:45",
+"Briefing van de hostess en de iconen"
+],
+[
+"14:00",
+"Kick-off: de iconen posten hun “battle” op Stories"
+],
+[
+"15:00",
+"The Clash Moment: elk icoon kleedt één klant aan, het publiek stemt"
+],
+[
+"Doorlopend",
+"Opnames in de booth, de hostess verzamelt de data"
+],
+[
+"18:00",
+"Einde van het event"
+]
+]
+},
+{
+"k": "p",
+"t": "In de weken vooraf: stickers en spiegelvinyl laten drukken, de hostess boeken en het team briefen. De week erna: een bedankmail met 10% korting en een highlight reel van de beste confessions."
+},
+{
+"k": "h",
+"t": "Social: digital first, physical second"
+},
+{
+"k": "cards",
+"items": [
+[
+"Vooraf, awareness",
+"“The Draft”: de twee iconen claimen hun rekken in een Reel. “Pick Your Fighter” op TikTok. Micro-influencers krijgen een Team Invite in een roze of zwarte envelop."
+],
+[
+"Tijdens, FOMO",
+"Story-takeover met polls, een BeReal-moment in de winkel en behind-the-scenes van de booth op TikTok."
+],
+[
+"Nadien, conversie",
+"Een highlight reel van de beste confessions en een push naar de winnende collectie online."
+]
+]
+},
+{
+"k": "h",
+"t": "Extra activaties"
+},
+{
+"k": "cards",
+"items": [
+[
+"The Digital Duel",
+"Geen “tag 3 vrienden”, maar een remix: volgers beantwoorden een stylingdilemma met een duet op TikTok."
+],
+[
+"The Stylist Takeover",
+"Twee modestudenten richten in de week voor het event elk een etalage in, één per kamp."
+]
+]
+},
+{
+"k": "h",
+"t": "Doelen",
+"p": "Streefcijfers uit het dossier, geen behaalde resultaten."
+},
+{
+"k": "kpi",
+"items": [
+[
+"50",
+"leads via de Confessional Booth"
+],
+[
+"15",
+"nieuwe klanten jonger dan 30"
+],
+[
+"15.000",
+"views op #PinkoClashAntwerp"
+],
+[
+"€ 3.500",
+"omzet op de dag zelf"
+]
+]
+},
+{
+"k": "p",
+"t": "De catering kost € 126, ruim binnen de limiet van € 200."
+},
+{
+"k": "h",
+"t": "Schaalbaar",
+"p": "De mechaniek blijft overal gelijk: kies een kant, maak content, verzamel data. Alleen de stijlen en de gezichten veranderen. In Londen kan dat “Punk vs. Prep” zijn, in Milaan “Classic vs. Street”."
+}
+],
+"fic": false
+},
+{
+"id": "ida",
+"t": "Ida Corner",
+"role": "Klantopdracht, naamlogo",
+"yr": "2026",
+"tools": "Moodboard, logo-ontwerp, kleurversies",
+"d": [
+"Voor Ida Corner ontwierp ik een naamlogo. De klant bezorgde een moodboard vol speelse, vloeibare retroletters, een aardbei in linosnede-stijl en een aardbeitattoo. Burnt orange en baby blue moesten er zeker in.",
+"Na de eerste voorstellen wilde ze de aardbei op een creatieve manier gebruiken en het speelse combineren met boldness. Daarom staat de naam nu in de aardbei zelf: dikke, vloeibare letters, met de pitjes als stippen ertussen.",
+"Ik vertrok telkens van de letters en vormen uit het moodboard en werkte verschillende richtingen uit. Daarna maakte ik kleurversies in het palet van de klant, ook in burgundy en lichtroos, en een icoon zonder naam, voor een profielfoto, sticker of stempel."
+],
+"cta": null,
+"note": "",
+"blocks": [
+{
+"k": "h",
+"t": "Het logo en het icoon"
+},
+{
+"k": "imgs",
+"items": [
+[
+"ic1",
+1.0
+],
+[
+"ic4",
+1.0
+]
+]
+},
+{
+"k": "h",
+"t": "Kleurversies"
+},
+{
+"k": "imgs",
+"items": [
+[
+"ic5",
+1.0
+],
+[
+"ic6",
+1.0
+],
+[
+"ic2",
+0.9031
+],
+[
+"ic3",
+0.9031
+]
+]
+},
+{
+"k": "h",
+"t": "Kleurenpalet"
+},
+{
+"k": "pal",
+"items": [
+[
+"Burnt orange",
+"#FB4D00",
+"#fff"
+],
+[
+"Baby blue",
+"#D2E8FF",
+"#662929"
+],
+[
+"Burgundy",
+"#662929",
+"#d2e8ff"
+],
+[
+"Buttercream",
+"#F0E89F",
+"#662929"
+],
+[
+"Lichtroos",
+"#F7D9DE",
+"#662929"
+]
+]
+}
+],
+"fic": false
+},
+{
+"id": "disney",
+"t": "Disney Winter Village",
+"role": "Bachelorproef / Concept & strategie",
+"yr": "2026",
+"tools": "Business Model Canvas, klantreis, Canva",
+"d": [
+"Voor mijn bachelorproef ontwikkelde ik een innovatief, transmediaal retailconcept voor Maasmechelen Village in samenwerking met Disney: Disney Winter Village. Het project combineert offline beleving met online engagement om de klassieke winkelervaring in het winterseizoen te transformeren.",
+"Na het concept werkte ik de volledige business- en operationele strategie stap voor stap uit. Ik stelde een gedetailleerd Business Model Canvas op, ontwierp strategische revenue-sharing partnerships met retailpartners en bracht de volledige transmediale klantreis in kaart.",
+"De website brengt het concept uit alsof het een echt event is. Mijn volledige paper deel ik enkel persoonlijk."
+],
+"cta": [
+"Bekijk het concept",
+"https://dylanprotasi.my.canva.site/"
+],
+"note": "",
+"blocks": [],
+"fic": false
+},
+{
+"id": "fifth",
+"t": "Magazine The Fifth",
+"role": "Eindwerk jaar 2 / Magazine",
+"yr": "2025",
+"tools": "Redactie, lay-out",
+"d": [
+"In mijn tweede jaar kregen we als eindwerk de opdracht om een eigen magazine te ontwikkelen. Zo ontstond The Fifth."
+],
+"cta": [
+"Lees het magazine",
+"https://drive.google.com/file/d/1V0Qgv0Xyy_nr-jYsvsraxb35QqaAKkbN/view?usp=sharing"
+],
+"note": "",
+"blocks": [
+{
+"k": "imgs",
+"items": [
+[
+"fifth-cover",
+0.7072
+]
+],
+"cap": "De cover van The Fifth, december 2024.",
+"file": 1
+}
+],
+"fic": false
+},
+{
+"id": "rhode",
+"t": "Rhode — Peptide Lip Boost",
+"role": "Fictieve campagne",
+"yr": "2026",
+"tools": "AI-beeld, Adobe Express",
+"d": [
+"Voor deze conceptuele reclame ontwikkelde ik een campagne voor mannen rond ruwe schoonheid voor Rhode, met de Peptide Lip Boost als cultfavoriet.",
+"In plaats van de overgeproduceerde, steriele studio-esthetiek koos ik bewust voor een authentieke winterlook die ook bij de esthetiek van het merk past. De campagne draait rond natuurlijke imperfectie, koude en rauwe huid, met het product subtiel en geloofwaardig in beeld.",
+"De beelden zijn volledig met AI geproduceerd en bewerkt in Adobe Express."
+],
+"cta": null,
+"note": "Deze beelden zijn uitsluitend ontwikkeld voor creatieve doeleinden. Dit is een fictief concept en geen officiële beelden. Alle rechten op namen, beelden en merken behoren toe aan Rhode. Er is geen commerciële intentie.",
+"blocks": [
+{
+"k": "imgs",
+"items": [
+[
+"r1",
+1.9081
+]
+]
+},
+{
+"k": "h",
+"t": "Meer beelden"
+},
+{
+"k": "imgs",
+"items": [
+[
+"r2",
+1.0
+],
+[
+"r3",
+1.3393
+],
+[
+"r4",
+0.7467
+],
+[
+"r5",
+0.7467
+],
+[
+"r6",
+0.7467
+]
+]
+}
+],
+"fic": true
+},
+{
+"id": "rhode-xmas",
+"t": "Rhode — Christmas Edit",
+"role": "Fictieve campagne",
+"yr": "2026",
+"tools": "Campagneconcept, art direction",
+"d": [
+"Voor deze fictieve kerstcampagne bedacht ik een feestelijke editie voor Rhode. De Peptide Lip Tints, de Glazing Milk en de Highlight Milk krijgen kerstsmaken en -kleuren: peppermint glaze, gingerbread, sugar cookie en mulled wine.",
+"Het beeld speelt met een warme, speelse kerst: een gigantische candy cane-tube in de sneeuw, een kerstmuts met een gingerbread-koekje, luminizers in zilver, goud en rood op een diepgroene achtergrond en een kerstboomdoos met een rode strik.",
+"Het merk blijft herkenbaar, clean en minimalistisch, maar krijgt een cadeaumoment dat je wil delen."
+],
+"cta": null,
+"note": "Deze beelden zijn uitsluitend ontwikkeld voor creatieve doeleinden. Dit is een fictief concept en geen officiële beelden. Alle rechten op namen, beelden en merken behoren toe aan Rhode. Er is geen commerciële intentie.",
+"blocks": [
+{
+"k": "imgs",
+"items": [
+[
+"xm6",
+1.791
+]
+]
+},
+{
+"k": "h",
+"t": "Meer beelden"
+},
+{
+"k": "imgs",
+"items": [
+[
+"xm1",
+0.7467
+],
+[
+"xm2",
+1.3393
+],
+[
+"xm3",
+1.3393
+],
+[
+"xm4",
+1.3393
+],
+[
+"xm5",
+1.3393
+],
+[
+"xm7",
+1.3393
+]
+]
+},
+{
+"k": "h",
+"t": "Pimple patches"
+},
+{
+"k": "imgs",
+"items": [
+[
+"xm8",
+1.3393
+]
+]
+},
+{
+"k": "h",
+"t": "Peppermint glaze"
+},
+{
+"k": "imgs",
+"items": [
+[
+"xp2",
+1.0
+],
+[
+"xp1",
+1.0
+],
+[
+"xc1",
+1.0
+]
+]
+},
+{
+"k": "h",
+"t": "Gingerbread"
+},
+{
+"k": "imgs",
+"items": [
+[
+"xp4",
+1.0
+],
+[
+"xp3",
+1.0
+],
+[
+"xc2",
+1.0
+]
+]
+},
+{
+"k": "h",
+"t": "Sugar cookie"
+},
+{
+"k": "imgs",
+"items": [
+[
+"xp6",
+1.0
+],
+[
+"xp5",
+1.0
+],
+[
+"xc3",
+1.0
+]
+]
+},
+{
+"k": "h",
+"t": "Mulled wine"
+},
+{
+"k": "imgs",
+"items": [
+[
+"xp8",
+1.0
+],
+[
+"xp7",
+1.0
+],
+[
+"xc4",
+1.0
+]
+]
+}
+],
+"fic": true
+},
+{
+"id": "ioan",
+"t": "IOAN — Sun Set 50",
+"role": "Fictieve campagne",
+"yr": "2026",
+"tools": "AI-beeld, Adobe Express",
+"d": [
+"Deze fictieve campagne voor de Sun Set 50 van IOAN is een cinematografische grooming-productie op een luxueus Mediterraans zwembaddek tijdens golden hour.",
+"Het concept focust op moeiteloze, onzichtbare zonbescherming en huidverzorging voor een actieve levensstijl, met een zongekust mannelijk model als middelpunt. De stijl combineert high-fashion editorial met rauwe, moderne skincare.",
+"De beelden zijn volledig met AI geproduceerd en bewerkt in Adobe Express."
+],
+"cta": null,
+"note": "Deze beelden zijn uitsluitend ontwikkeld voor creatieve doeleinden. Dit is een fictief concept en geen officiële beelden. Alle rechten op namen, beelden en merken behoren toe aan IOAN. Er is geen commerciële intentie.",
+"blocks": [
+{
+"k": "imgs",
+"items": [
+[
+"ban",
+1.8
+]
+]
+},
+{
+"k": "h",
+"t": "Meer beelden"
+},
+{
+"k": "imgs",
+"items": [
+[
+"lig",
+1.791
+],
+[
+"spr",
+0.7467
+],
+[
+"pro",
+1.3389
+],
+[
+"adv",
+0.8
+]
+]
+}
+],
+"fic": true
+},
+{
+"id": "lipton",
+"t": "Lipton Ice Tea Sparkling",
+"role": "Schoolopdracht / Instagram-carrousel",
+"yr": "2026",
+"tools": "Adobe Photoshop",
+"d": [
+"Voor een schoolopdracht in Photoshop maakte ik een Instagram-carrousel voor Lipton Ice Tea Sparkling. De opdracht: het drankje centraal zetten en volledig in de stijl van het merk werken, met zichtbare samenhang in kleuren, logo, tekst en vormen.",
+"Daarom draait alles om het blauw en geel van Lipton. Grote gele cirkels vormen de achtergrond, de titels staan in vette witte letters met een gekleurde schaduw en overal vliegen citroenschijven, theeblaadjes en bubbels rond.",
+"De carrousel bestaat uit vijf slides: de fles met “Lekker bruisend”, een bruisende close-up, een opengesneden fles met de ingrediënten (“Echte thee, echte bubbels”), een zomermoment waarop twee glazen klinken en een slot met een fictieve winactie en een duidelijke call-to-action: “Tag jouw zomermaatje & win!”"
+],
+"cta": null,
+"note": "Dit is een schoolopdracht en een fictief concept, zonder commerciële intentie. Alle rechten op namen, beelden en merken behoren toe aan Lipton.",
+"blocks": [
+{
+"k": "h",
+"t": "De carrousel",
+"p": "Vijf slides voor Instagram. Scroll opzij om ze te bekijken."
+},
+{
+"k": "slides",
+"items": [
+[
+"lp1",
+0.8
+],
+[
+"lp2",
+0.8
+],
+[
+"lp3",
+0.8
+],
+[
+"lp4",
+0.8
+],
+[
+"lp5",
+0.8
+]
+]
+}
+],
+"fic": true
+}
+]
+}
