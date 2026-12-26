@@ -20,7 +20,8 @@
 "cs1": "video/cs1.mp4",
 "cs2": "video/cs2.mp4",
 "cs3": "video/cs3.mp4",
-"cs4": "video/cs4.mp4"
+"cs4": "video/cs4.mp4",
+"elle": "video/elle.mp4"
 },
 "I": {
 "ic5": "img/ic5.jpg",
@@ -99,16 +100,24 @@
 "t": "Serving Looks & Lunch",
 "role": "Groepsopdracht / Short form video",
 "yr": "2026",
-"tools": "Concept, regie, montage, social media",
+"tools": "Concept, montage, social media",
 "d": [
 "Voor het vak short form video bedachten Keisha en ik een nieuwe videorubriek voor ELLE België, gebaseerd op de foodrubriek ELLE Eten: Serving Looks & Lunch.",
-"Een carpool mukbang waarin een gast in de auto zijn look toont, een gerecht eet en dat een score geeft. De eerste aflevering is met rapper Freddie Konings.",
+"Keisha presenteert, ik deed de montage. In elke aflevering stapt een gast in de auto voor een carpool mukbang: samen eten halen, parkeren en praten over food en stijl. De eerste gast is rapper Freddie Konings.",
 "Elke aflevering heeft dezelfde vaste onderdelen: de vraag “Wat is jouw go-to recipe?”, de look van de gast en een score op 10. In de caption verwijst ELLE naar het artikel, zodat video en tekst elkaar versterken."
 ],
 "cta": null,
 "note": "Dit is een schoolopdracht en een fictief concept zonder commerciële intentie. Alle rechten op naam en merk behoren toe aan ELLE België.",
 "fic": true,
 "blocks": [
+{
+"k": "h",
+"t": "De eerste aflevering",
+"p": "Met Freddie Konings. 2:59, verticaal gefilmd in de auto. Zet je geluid aan."
+},
+{
+"k": "film"
+},
 {
 "k": "h",
 "t": "Het concept"
@@ -118,25 +127,35 @@
 "items": [
 [
 "Carpool mukbang",
-"Een gast, een auto en een gerecht uit ELLE Eten. De camera blijft dicht bij het gesprek."
+"Een gast, een auto en een gerecht. De camera blijft dicht bij het gesprek."
 ],
 [
 "Vaste onderdelen",
-"Go-to recipe, de look van de gast en een score op 10."
+"De go-to recipe, de look van de gast en een score op 10."
 ],
 [
-"Eerste gast",
-"Freddie Konings, 2:59 in 9:16, gemonteerd met logo-animatie, ondertitels en geluid."
+"Montage",
+"Een hook in de eerste seconden, ondertitels, split screen, geluidseffecten en een geanimeerd logo."
 ]
 ]
 },
 {
 "k": "h",
-"t": "Logo"
+"t": "Het logo",
+"p": "In de video wordt er een hap uit het bord genomen."
 },
 {
-"k": "p",
-"t": "Het logo krijgt in de video een hap: eerst staat het bord nog heel in beeld, daarna is er een stuk uit gebeten."
+"k": "imgs",
+"items": [
+[
+"elle-bord",
+0.7297
+],
+[
+"elle-logo",
+0.7297
+]
+]
 }
 ]
 },
