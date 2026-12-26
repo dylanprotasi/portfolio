@@ -127,5 +127,68 @@ a.ph:hover .kijk,a.ph:focus-visible .kijk{opacity:1;transform:translate(-50%,0)}
 .slot2 .t{padding:max(18px,1.5vw);display:flex;flex-direction:column}.slot2 .t b{font-weight:400;font-size:max(19px,1.9vw);line-height:1.05;text-transform:uppercase}.slot2 .go{padding:.9em 1.1em;margin-top:auto;align-self:flex-start;background:#6b1226;color:#fff;text-decoration:none;font-size:max(12px,.95vw);line-height:1}.slot2 a:hover .go{background:#3f0813}
 .eind{background:#3f0813;color:#f3e9ea;padding:26px 7vw;display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;font-size:13px;line-height:1.5}.eind p{max-width:70ch}.eind a{text-decoration:underline;text-underline-offset:.2em}
 .typ{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:#6b1226;color:#fff;text-transform:uppercase;font-size:max(17px,1.7vw);line-height:.95}
-.film3{max-width:min(100%,calc(.87*86vh))}.film3>.prt{flex:2.1 1 0}.stil{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:max(18px,2.2vw)}.stil .prt{flex:none}
-@media(max-width:760px){.film3{max-width:100%}.film3>.prt{flex:1 1 100%}.stil{flex-direction:row;flex-basis:100%}.stil .prt{flex:1 1 0}.blk{grid-template-columns:1fr;padding:44px 20px;gap:26px}.lab{position:relative;top:0}.rij{flex-wrap:wrap}.prt{flex:1 1 calc(50% - 9px)}.prt.breed,.prt.een{flex-basis:100%}.slot2{grid-template-columns:1fr;padding:40px 20px;gap:20px}.eind{padding:24px 20px}.terug{top:12px;padding:10px 14px;font-size:13px}.sh.kaart.kop{padding:20px}.krt.pal{grid-template-columns:1fr 1fr}.stp div{grid-template-columns:6em 1fr}}
+
+.film3{gap:max(20px,2.6vw)}.film3>.prt{flex:0 0 min(50%,calc(.5625*84vh))}.film3>.stil{flex:1;display:grid;grid-template-columns:1fr;min-width:0}
+@media(max-width:760px){.film3>.prt,.film3>.stil{flex:1 1 100%}.blk{grid-template-columns:1fr;padding:44px 20px;gap:26px}.lab{position:relative;top:0}.rij{flex-wrap:wrap}.prt{flex:1 1 calc(50% - 9px)}.prt.breed,.prt.een{flex-basis:100%}.slot2{grid-template-columns:1fr;padding:40px 20px;gap:20px}.eind{padding:24px 20px}.terug{top:12px;padding:10px 14px;font-size:13px}.sh.kaart.kop{padding:20px}.krt.pal{grid-template-columns:1fr 1fr}.stp div{grid-template-columns:6em 1fr}}
+/* ---------- merkthema's ---------- */
+@font-face{font-family:Bodoni;src:url(fonts/bodoni.woff2);font-display:swap}@font-face{font-family:Bodoni;font-style:italic;src:url(fonts/bodoni-i.woff2);font-display:swap}@font-face{font-family:AntonL;src:url(fonts/anton.woff2);font-display:swap}@font-face{font-family:JostL;src:url(fonts/jost.woff2);font-display:swap}@font-face{font-family:JostL;font-weight:500;src:url(fonts/jost5.woff2);font-display:swap}@font-face{font-family:PoppinsL;src:url(fonts/poppins.woff2);font-display:swap}@font-face{font-family:Lilita;src:url(fonts/lilita.woff2);font-display:swap}@font-face{font-family:CinzelL;src:url(fonts/cinzel.woff2);font-display:swap}@font-face{font-family:SyncopateL;src:url(fonts/syncopate.woff2);font-display:swap}@font-face{font-family:PlexL;src:url(fonts/plex.woff2);font-display:swap}
+.tm{--pap:#fbfaf7;--ink:#1b1a19;--tit:#6b1226;--acc:#6b1226;--accink:#fff;--t1:#d6e287;--t2:#94b0e2;--bA:#dcdbd7;--bB:#e8e7e3;--bH:#dcdbd7;--bN:var(--acc);--bF:#1b1a19;--hf:inherit;--k:1;--case:uppercase;--ls:-.02em;--rad:0px;background:var(--bA)}
+.tm .sc{background:var(--bH);background-image:url(../img/tex/wit.jpg);background-size:cover;background-blend-mode:multiply}
+.tm .blk{background-image:url(../img/tex/wit.jpg);background-blend-mode:multiply;background-size:cover}
+.tm .blk.wall{background-color:var(--bA)}.tm .blk.plaster{background-color:var(--bB)}
+.tm .kop,.tm .lab,.tm .vel,.tm .krt:not(.pal)>div,.tm .slot2 a{background:var(--pap);color:var(--ink);border-radius:var(--rad)}
+.tm .kaart.kop h1{font-family:var(--hf);font-size:max(calc(28px*var(--k)),calc(4*var(--u)*var(--k)));text-transform:var(--case);letter-spacing:var(--ls);color:var(--tit)}
+.tm .lab h2{font-family:var(--hf);font-size:max(calc(22px*var(--k)),calc(2.1vw*var(--k)));text-transform:var(--case);letter-spacing:var(--ls);color:var(--tit)}
+.tm .krt b,.tm .slot2 .t b{font-family:var(--hf);text-transform:var(--case);letter-spacing:var(--ls);color:var(--tit)}
+.tm .krt b{font-size:max(calc(17px*var(--k)),calc(1.4vw*var(--k)))}.tm .slot2 .t b{font-size:max(calc(19px*var(--k)),calc(1.9vw*var(--k)))}
+.tm .krt.kpi b{font-size:max(calc(36px*var(--k)),calc(3.3vw*var(--k)))}.tm .krt.vs b{font-size:max(calc(26px*var(--k)),calc(2.7vw*var(--k)))}
+.tm .krt.pal b{color:inherit;font-size:max(14px,1.15vw)}
+.tm .nr,.tm .kop dt,.tm .stp b{color:var(--acc2,var(--tit))}
+.tm .knop,.tm .slot2 .go{background:var(--acc);color:var(--accink);border-radius:var(--rad)}.tm .knop:hover,.tm .slot2 a:hover .go{background:var(--ink);color:var(--pap)}
+.tm .terug{background:var(--acc);color:var(--accink)}
+.tm .tape.li{background:var(--t1)}.tm .tape.bl{background:var(--t2)}
+.tm .slot2{background:var(--bN) url(../img/tex/wit.jpg) 0 0/cover;background-blend-mode:multiply}
+.tm .eind{background:var(--bF);color:var(--fink,#fff)}
+.tm .prt:not(.film){border-radius:var(--rad);overflow:hidden}.tm .bij{color:var(--bij,inherit)}
+/* ELLE: rood, wit, zwarte didone */
+.t-elle{--tit:#d2192c;--acc:#d2192c;--bH:#e01c30;--bA:#fff;--bB:#f6e3e2;--hf:Bodoni,Didot,serif;--k:1.12;--ls:-.03em;--t1:#1b1a19;--t2:#e4384a;--bF:#111}
+/* KFD: nachtblauw, cyaan, oranje, filmstrook */
+.t-kinepolis{--tit:#0b2c68;--acc:#f28c1c;--accink:#0a1c44;--acc2:#0d7fb8;--bH:#103a86;--bA:#0f3478;--bB:#0a2558;--bN:#1f9ad6;--bF:#071a40;--hf:AntonL,Impact,sans-serif;--k:1.14;--ls:.005em;--t1:#2ba6e0;--t2:#f28c1c}
+.t-kinepolis .prt.film{border-radius:3px;box-shadow:.4vw .8vw 1.4vw rgba(0,0,0,.5);padding:max(22px,1.9vw) max(6px,.5vw) max(6px,.5vw);background:repeating-linear-gradient(90deg,transparent 0 7px,#e9eef8 7px 17px,transparent 17px 24px) 0 max(6px,.5vw)/100% max(9px,.85vw) no-repeat,#0b0b0d}
+.t-kinepolis .prt.film figcaption{color:#fff}
+/* Hampton Bays: gespatieerd logo met rood streepje, polaroids, gestreepte luifel */
+.t-hampton{--tit:#1d1d22;--acc:#c5202e;--bH:#25252b;--bA:#f7f1e6;--bB:#fbd9e4;--bN:#25252b;--bF:#17171b;--hf:JostL,"Gill Sans",sans-serif;--k:.88;--ls:.13em;--t1:#ee9ab5;--t2:#8fae3a}
+.t-hampton .kop h1:after,.t-hampton .lab h2:after{content:"";display:block;width:2.2em;height:2px;background:#c5202e;margin:.55em 0 0}
+.t-hampton .blk.plaster{background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.55) 0 4vw,transparent 4vw 8vw),url(../img/tex/wit.jpg);background-blend-mode:normal,multiply}
+.t-hampton .prt:not(.film){padding:max(9px,.8vw) max(9px,.8vw) max(30px,2.8vw);background:#fdfcf8}
+/* rhode kerst: candy cane, dennengroen, crème */
+.t-rhode-xmas{--tit:#a81c28;--acc:#a81c28;--bA:#fbf3e8;--bB:#1f6146;--bN:#a81c28;--bF:#143f2e;--pap:#fffdf9;--hf:JostL,Futura,sans-serif;--k:1.12;--case:lowercase;--ls:-.045em;--t1:repeating-linear-gradient(115deg,#b3202a 0 9px,#fff 9px 18px);--t2:repeating-linear-gradient(115deg,#b3202a 0 9px,#fff 9px 18px);--rad:10px}
+.t-rhode-xmas .sc{background:url(../img/tex/wit.jpg) 0 0/cover,repeating-linear-gradient(115deg,#b3202a 0 5vw,#fdf6ee 5vw 10vw);background-blend-mode:multiply}
+.t-rhode-xmas .spine,.t-rhode .spine{border-radius:0}
+.t-rhode-xmas .kop h1,.t-rhode-xmas .lab h2,.t-rhode .kop h1,.t-rhode .lab h2{font-weight:500}
+/* rhode: grijs, ijsblauw, zacht en afgerond */
+.t-rhode{--tit:#54585c;--ink:#3b3f42;--acc:#6d7276;--bH:#d3e0ea;--bA:#f0efec;--bB:#dbe4ea;--bN:#aebbc5;--bF:#54585c;--pap:#fdfdfc;--hf:JostL,Futura,sans-serif;--k:1.12;--case:lowercase;--ls:-.045em;--t1:#c3ccd2;--t2:#e6dfd4;--rad:20px}
+/* Ida Corner: klantpalet, vloeibare letters, pitjes */
+.t-ida{--tit:#662929;--ink:#662929;--acc:#fb4d00;--accink:#fff;--bH:#d2e8ff;--bA:#f3e79b;--bB:#f9d9df;--bN:#fb4d00;--bF:#662929;--pap:#fffbea;--hf:Lilita,"Arial Rounded MT Bold",sans-serif;--k:1.12;--ls:0;--t1:#fb4d00;--t2:#a9cff5;--rad:26px}
+.t-ida .blk.wall,.t-ida .blk.plaster,.t-ida .sc{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cg fill='%23662929' fill-opacity='.17'%3E%3Cellipse cx='30' cy='32' rx='5' ry='8' transform='rotate(18 30 32)'/%3E%3Cellipse cx='108' cy='58' rx='5' ry='8' transform='rotate(-14 108 58)'/%3E%3Cellipse cx='58' cy='112' rx='5' ry='8' transform='rotate(8 58 112)'/%3E%3C/g%3E%3C/svg%3E"),url(../img/tex/wit.jpg);background-size:150px,cover;background-blend-mode:normal,multiply}
+.t-ida .krt.pal>div{border-radius:22px}
+/* The Fifth: zwart-wit met oudroze masthead */
+.t-fifth{--tit:#111;--acc:#e0bcbd;--accink:#111;--acc2:#a06d70;--bH:#4a4a4b;--bA:#e9e7e5;--bB:#dcb8ba;--bN:#e0bcbd;--bF:#111;--hf:Bodoni,Didot,serif;--k:1.3;--ls:-.045em;--t1:#e0bcbd;--t2:#2b2b2c}
+.t-fifth .leer{filter:grayscale(1) brightness(.75)}.t-fifth .lab h2,.t-fifth .vel .eerst{font-family:Bodoni,serif;font-style:italic;text-transform:none}
+/* Disney Winter Village: nachtblauw, goud, sterren */
+.t-disney{--pap:linear-gradient(160deg,#1b2b8e,#111b63);--ink:#eef0ff;--tit:#f3cf74;--acc:#e9bd57;--accink:#101a5c;--acc2:#f3cf74;--bH:#24339f;--bA:#18237c;--bB:#18237c;--bN:#3a2c9a;--bF:#0b1247;--hf:CinzelL,serif;--k:.98;--ls:0;--t1:#e9bd57;--t2:#e9bd57}
+.t-disney .sc,.t-disney .blk{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='260'%3E%3Cg fill='%23ffe9ad'%3E%3Ccircle cx='30' cy='40' r='1.6'/%3E%3Ccircle cx='120' cy='90' r='1'/%3E%3Ccircle cx='210' cy='30' r='2'/%3E%3Ccircle cx='280' cy='150' r='1.300'/%3E%3Ccircle cx='70' cy='190' r='1.800'/%3E%3Ccircle cx='170' cy='220' r='1'/%3E%3Cpath d='M250 80l2 7 7 2-7 2-2 7-2-7-7-2 7-2zM95 135l1.500 5 5 1.500-5 1.500-1.500 5-1.500-5-5-1.500 5-1.500z'/%3E%3C/g%3E%3C/svg%3E"),url(../img/tex/felt.jpg);background-size:320px,cover;background-blend-mode:normal,luminosity}
+.t-disney .kop,.t-disney .lab,.t-disney .vel,.t-disney .slot2 a{border:1px solid rgba(243,207,116,.75)}.t-disney .knop:hover,.t-disney .slot2 a:hover .go{background:#fff;color:#101a5c}
+/* Lipton: blauw, zon, vette letters met schaduw */
+.t-lipton{--tit:#12307b;--ink:#12307b;--acc:#d3202f;--bH:#4aa3ea;--bA:#4aa3ea;--bB:#ffd21f;--bN:#ffd21f;--bF:#12307b;--pap:#fff;--hf:PoppinsL,sans-serif;--k:.92;--ls:-.03em;--t1:#ffcb00;--t2:#5cab4a;--rad:14px}
+.t-lipton .sc,.t-lipton .blk.wall{background-blend-mode:normal,multiply!important;background-image:radial-gradient(circle at 78% 60%,#ffcb00 0 24vw,transparent 24.1vw),url(../img/tex/wit.jpg)}.t-lipton .blk.wall{background-image:radial-gradient(circle at 2% 100%,#ffcb00 0 20vw,transparent 20.1vw),url(../img/tex/wit.jpg)}
+/* IOAN: zwembadtegels, kobalt, zonsondergang */
+.t-ioan{--tit:#1c4a9e;--ink:#1d2b45;--acc:#f07a2b;--accink:#1d2b45;--acc2:#b9530e;--bA:#f3e7d8;--bB:#9fd0dd;--bN:#1c4a9e;--bF:#123067;--hf:PlexL,monospace;--k:.88;--ls:-.04em;--t1:#f07a2b;--t2:#1c4a9e}
+.t-ioan .sc{background:url(../img/tex/wit.jpg) 0 0/cover,linear-gradient(180deg,#8fbfe0,#fbd9b4 52%,#f3a264 100%);background-blend-mode:multiply}
+.t-ioan .blk.plaster{background-image:linear-gradient(rgba(255,255,255,.55) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.55) 2px,transparent 2px),url(../img/tex/wit.jpg);background-size:max(44px,4vw) max(44px,4vw),max(44px,4vw) max(44px,4vw),cover;background-blend-mode:normal,normal,multiply}
+.tm .slot2 .t b{margin-bottom:.7em}
+/* PINKO: fuchsia en zwart, breed logo */
+.t-pinko{--tit:#0a0a0a;--acc:#d8006f;--acc2:#d8006f;--bH:#f0107f;--bA:#f0107f;--bB:#161616;--bN:#161616;--bF:#d8006f;--hf:SyncopateL,"Arial Black",sans-serif;--k:.72;--ls:-.05em;--t1:#0a0a0a;--t2:#fff}
+.t-pinko .blk.plaster{--bij:#fff}.t-pinko .prt.film{background:#f0107f}.t-pinko .prt.film figcaption{color:#fff}.t-pinko .blk.plaster .tape.li{background:#f0107f}.tm.t-pinko .krt.kpi>div{background:#0a0a0a;color:#fff}.tm.t-pinko .krt.kpi b{color:#ff4aa5}
+.tm.t-pinko .krt.vs>div:first-child{background:#d8006f;color:#fff}.tm.t-pinko .krt.vs>div:first-child b{color:#fff}
+@media(max-width:760px){.t-lipton .sc{background-image:radial-gradient(circle at 60% 72%,#ffcb00 0 46vw,transparent 46.3vw),url(../img/tex/wit.jpg)}}
