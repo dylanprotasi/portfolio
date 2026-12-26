@@ -95,6 +95,52 @@
 },
 "P": [
 {
+"id": "elle",
+"t": "Serving Looks & Lunch",
+"role": "Groepsopdracht / Short form video",
+"yr": "2026",
+"tools": "Concept, regie, montage, social media",
+"d": [
+"Voor het vak short form video bedachten Keisha en ik een nieuwe videorubriek voor ELLE België, gebaseerd op de foodrubriek ELLE Eten: Serving Looks & Lunch.",
+"Een carpool mukbang waarin een gast in de auto de look van de dag toont, een gerecht eet en dat beoordeelt. De eerste aflevering is met rapper Freddie Konings, een rubriek in de stijl van Zoef Zoef Zoë.",
+"Elke aflevering heeft dezelfde vaste onderdelen: de vraag “Wat is jouw go-to recipe?”, de look van de gast en een score op 10. In de caption verwijst ELLE naar het artikel, zodat video en tekst elkaar versterken."
+],
+"cta": null,
+"note": "Dit is een schoolopdracht en een fictief concept zonder commerciële intentie. Alle rechten op naam en merk behoren toe aan ELLE België.",
+"fic": true,
+"blocks": [
+{
+"k": "h",
+"t": "Het concept"
+},
+{
+"k": "cards",
+"items": [
+[
+"Carpool mukbang",
+"Een gast, een auto en een gerecht uit ELLE Eten. De camera blijft dicht bij het gesprek."
+],
+[
+"Vaste onderdelen",
+"Go-to recipe, de look van de gast en een score op 10."
+],
+[
+"Eerste gast",
+"Freddie Konings, 2:59 in 9:16, gemonteerd met logo-animatie, ondertitels en geluid."
+]
+]
+},
+{
+"k": "h",
+"t": "Logo"
+},
+{
+"k": "p",
+"t": "Het logo is een bite-letter wordmark: zware zwarte letters met een echte hap eruit, in crème en ELLE-rood. In de video wordt de hap live genomen."
+}
+]
+},
+{
 "id": "kinepolis",
 "t": "Kinepolis Film Distribution",
 "role": "Stage / Marketing Assistent",
