@@ -3,184 +3,165 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>dylanprotasi | Marketing, content &amp; fashion</title>
-<meta name="description" content="Portfolio van Dylan Protasi: marketing, content en fashion. Stages, klantopdrachten en conceptwerk.">
+<title>Dylan Protasi | Marketing &amp; Content</title>
+<meta name="description" content="Portfolio van Dylan Protasi: marketing, content en fashion.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bd:#6b1226;--bd2:#4a0b19;--bg:#fbf8f4;--ink:#1c1416;--mut:#7a6a6d;--line:#e6dcd8;--ez:cubic-bezier(.16,.84,.24,1)}
+:root{--bd:#6b1226;--bd2:#4a0b19;--bg:#f9f8f6;--ink:#161213;--mut:#9a9190;--ez:cubic-bezier(.16,.84,.24,1)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{background:var(--bg);color:var(--ink);font:300 17px/1.7 Jost,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--bg);color:var(--ink);font:400 14px/1.55 Syne,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
-.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:#fff;padding:8px 12px;z-index:99}
-/* header */
-header{position:sticky;top:0;z-index:50;background:rgba(251,248,244,.92);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s,transform .5s var(--ez)}
-header.sc{border-color:var(--line)}header.hd{transform:translateY(-100%)}
-.hw{max-width:1280px;margin:0 auto;padding:22px 32px 16px;display:flex;flex-direction:column;align-items:center;gap:14px}
-.logo{font:400 26px/1 Jost,sans-serif;letter-spacing:.34em;text-transform:lowercase;color:var(--bd);padding-left:.34em}
-nav{display:flex;gap:38px;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:400}
-nav a{position:relative;padding:4px 0;color:var(--ink);transition:color .25s}
-nav a:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--bd);transform:scaleX(0);transform-origin:0 50%;transition:transform .45s var(--ez)}
-nav a:hover,nav a.on{color:var(--bd)}nav a:hover:after,nav a.on:after{transform:scaleX(1)}
-.mb{display:none}
-/* layout */
-section{padding:130px 32px}
-.w{max-width:1180px;margin:0 auto}
-h2{font:500 clamp(34px,4.4vw,58px)/1.05 'Cormorant Garamond',serif;letter-spacing:.01em;color:var(--bd);text-transform:uppercase;letter-spacing:.06em}
-.eb{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--mut);margin-bottom:18px}
-.btn{display:inline-block;margin-top:34px;padding:15px 38px;border:1px solid var(--bd);color:var(--bd);font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;font-weight:400;position:relative;overflow:hidden;z-index:0;transition:color .45s var(--ez);cursor:pointer;background:none;font-family:inherit}
-.btn:before{content:"";position:absolute;inset:0;background:var(--bd);transform:translateY(101%);transition:transform .5s var(--ez);z-index:-1}
-.btn:hover{color:#fff}.btn:hover:before{transform:none}
-.btn.f{background:var(--bd);color:#fff}.btn.f:before{background:var(--bd2)}
+.ul{color:var(--bd);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;transition:text-underline-offset .3s var(--ez)}.ul:hover{text-underline-offset:6px}
+/* nav */
+#nav{position:fixed;left:0;top:0;right:0;z-index:50;display:flex;justify-content:space-between;padding:16px 4px 0 4px;color:#fff;mix-blend-mode:difference;pointer-events:none}
+#nav a{pointer-events:auto}
+#nav nav{display:flex;gap:30px;font-size:15px;padding-left:2px}
+#nav nav a{position:relative;padding:2px 0}
+#nav nav a:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:#fff;transform:scaleX(0);transform-origin:0 50%;transition:transform .5s var(--ez)}
+#nav nav a:hover:after,#nav nav a.on:after{transform:scaleX(1)}
+#nav .so{display:flex;gap:26px;padding-right:12px;font-size:13px}
+#mb{display:none}
 /* hero */
-.hero{padding:90px 32px 120px;text-align:center}
-.hero p.k{font:italic 400 clamp(30px,4.6vw,64px)/1.12 'Cormorant Garamond',serif;max-width:980px;margin:0 auto;color:var(--ink)}
-.hero p.k em{color:var(--bd)}
-.hero .sub{max-width:620px;margin:34px auto 0;color:var(--mut)}
-.hero .scrl{display:block;margin:70px auto 0;width:1px;height:70px;background:linear-gradient(var(--bd),transparent);animation:ln 2.2s var(--ez) infinite;transform-origin:top}
-@keyframes ln{0%{transform:scaleY(0)}60%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+.hero{position:relative}
+.strip{position:relative;display:flex;gap:14px;height:min(32vw,300px);overflow:hidden;margin-bottom:14px}
+.strip i{display:block;flex:var(--r) 1 0;min-width:0;overflow:hidden}
+.strip img{width:100%;height:100%;object-fit:cover;filter:blur(9px);transform:scale(1.12)}
+.wm{position:absolute;left:50%;top:44px;transform:translateX(-50%);text-align:center;z-index:5;color:var(--bd);width:max-content;max-width:94vw}
+.wm b{display:block;font:800 clamp(46px,7.2vw,104px)/.86 Syne,sans-serif;letter-spacing:-.045em;text-transform:none}
+.wm span{display:block;margin-top:12px;font:700 clamp(15px,1.7vw,24px)/1 Syne,sans-serif;letter-spacing:-.01em}
+.mos{display:flex;flex-direction:column;gap:14px}
+.mr{display:flex;gap:14px;height:min(21vw,300px)}
+.mr a{display:block;flex:var(--r) 1 0;min-width:0;overflow:hidden;background:#e7e3de}
+.mr img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ez)}
+.mr a:hover img{transform:scale(1.05)}
+/* intro */
+.intro{background:#fff;margin-top:14px;padding:130px 4vw 120px;display:grid;grid-template-columns:1.05fr .95fr;gap:8vw}
+.intro p{max-width:560px}
+.intro .l p{font-size:clamp(17px,1.7vw,24px);line-height:1.4;font-weight:400}.intro .l p+p{margin-top:22px}
+.intro .r p{font-size:13px;line-height:1.7;color:#4b4244;padding-top:6px}
 /* what */
-#doen{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.two{display:grid;grid-template-columns:1fr 1.15fr;gap:90px;align-items:start}
-.svc{list-style:none;border-top:1px solid var(--line)}
-.svc li{display:flex;gap:26px;align-items:baseline;padding:24px 0;border-bottom:1px solid var(--line);transition:padding .5s var(--ez),color .3s}
-.svc li b{font:italic 400 18px 'Cormorant Garamond',serif;color:var(--bd);min-width:32px}
-.svc li span{font:400 24px/1.2 'Cormorant Garamond',serif}
-.svc li small{display:block;font:300 14px/1.5 Jost;color:var(--mut);margin-top:4px}
-.svc li:hover{padding-left:16px}
+.what{display:grid;grid-template-columns:1fr 1fr;gap:6vw;padding:120px 4vw 130px;align-items:start}
+.what .ph{aspect-ratio:3/4;max-width:560px;overflow:hidden;background:#e7e3de}
+.what .ph img{width:100%;height:100%;object-fit:cover}
+.what h2,.ab h2,.pf h2{font:800 17px/1 Syne,sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.what .tx{padding-top:30px;max-width:420px}
+.what ul{list-style:none;margin-top:90px;font-size:12.5px;line-height:2.2}
+.what ul li{transition:transform .4s var(--ez),color .3s}.what ul li:hover{transform:translateX(8px);color:var(--bd)}
+.what .ul{display:inline-block;margin-top:34px;font-size:12.5px}
 /* about */
-.ab{display:grid;grid-template-columns:.9fr 1.1fr;gap:100px;align-items:center}
-.ph{position:relative;aspect-ratio:3/4;overflow:hidden}
-.ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ez)}
-.ph:hover img{transform:scale(1.04)}
-.ph:after{content:"";position:absolute;inset:14px;border:1px solid rgba(255,255,255,.7);pointer-events:none}
-.ab p{margin-top:22px;max-width:520px;color:#3b2f32}
-.ab p:first-of-type{margin-top:28px;font:400 22px/1.5 'Cormorant Garamond',serif;color:var(--ink)}
+.ab{position:relative;background:var(--bd);color:#fff;display:grid;grid-template-columns:1fr 1fr;min-height:560px;overflow:hidden}
+.ab .t{padding:60px 4vw 60px;display:flex;flex-direction:column}
+.ab .t .ul{color:#e8c7ce;font-size:12px;margin-top:10px;align-self:flex-start}
+.ab .cols{margin-top:auto;padding-top:60px;border-top:1px solid rgba(255,255,255,.3);display:grid;grid-template-columns:1fr 1fr;gap:26px;font-size:11.5px;line-height:1.6;color:#f0dde1}
+.ab .cols p{margin-top:0}
+.ab .im{position:relative;overflow:hidden}
+.ab .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
 /* portfolio */
-.sh{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:60px;border-bottom:1px solid var(--line);padding-bottom:26px}
-.sh p{max-width:380px;color:var(--mut);font-size:15px}
-.grp{font:italic 400 22px 'Cormorant Garamond',serif;color:var(--mut);margin:70px 0 28px;display:flex;align-items:center;gap:18px}
-.grp:after{content:"";flex:1;height:1px;background:var(--line)}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:56px 36px}
-.it{display:block}
-.it .im{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e9e0dc}
-.it .im img{width:100%;height:100%;object-fit:cover;transition:transform 1.3s var(--ez),filter .6s}
-.it .im:after{content:"Bekijk project";position:absolute;left:0;right:0;bottom:0;padding:18px;text-align:center;color:#fff;font-size:12px;letter-spacing:.26em;text-transform:uppercase;background:linear-gradient(transparent,rgba(74,11,25,.85));transform:translateY(101%);transition:transform .6s var(--ez)}
-.it:hover .im img{transform:scale(1.06)}.it:hover .im:after{transform:none}
-.it h3{margin-top:18px;font:italic 500 clamp(18px,1.7vw,22px)/1.2 'Cormorant Garamond',serif;letter-spacing:.14em;text-transform:uppercase;transition:color .3s}
-.it:hover h3{color:var(--bd)}
-.it span{display:block;font-size:13px;color:var(--mut);margin-top:3px}
-/* cv */
-#cv{background:var(--bd);color:#f4e9e6}
-#cv h2{color:#fff}#cv .eb{color:#d7b4bb}
-.tl{margin-top:60px;border-top:1px solid rgba(255,255,255,.22)}
-.tl div{display:grid;grid-template-columns:200px 1fr 1.1fr;gap:30px;padding:28px 0;border-bottom:1px solid rgba(255,255,255,.22);transition:background .4s,padding .5s var(--ez)}
-.tl div:hover{background:rgba(255,255,255,.05);padding-left:18px}
-.tl b{font:italic 400 19px 'Cormorant Garamond',serif;color:#e8c7ce}
-.tl strong{font:500 24px/1.2 'Cormorant Garamond',serif;font-weight:500;color:#fff}
-.tl p{font-size:15px;color:#dcc5c9}
+.pf{padding:70px 14px 130px}
+.pf .h{display:flex;justify-content:space-between;align-items:baseline;padding:0 0 14px 0}
+.pf .h a{font-size:11px}
+.cl{display:grid;grid-template-columns:repeat(3,1fr);gap:0 28px;align-items:start}
+.cl>div{display:flex;flex-direction:column;gap:0}
+.pj{display:block;margin-bottom:34px;padding:0 14px}
+.pj .im{overflow:hidden;background:#e7e3de}
+.pj img{width:100%;height:auto;transition:transform 1.3s var(--ez),opacity .4s}
+.pj:hover img{transform:scale(1.04);opacity:.92}
+.pj span{display:block;margin-top:10px;font-size:10.5px;letter-spacing:.02em;text-transform:uppercase;color:var(--mut);transition:color .3s}
+.pj:hover span{color:var(--bd)}
+/* slider */
+.sl{background:#fff;padding:120px 4vw;position:relative;text-align:center}
+.sl .who{font-size:12.5px;letter-spacing:.04em;margin-bottom:64px}
+.sl .q{max-width:720px;margin:0 auto;font-size:clamp(16px,1.55vw,21px);line-height:1.5;min-height:200px;transition:opacity .45s,transform .6s var(--ez)}
+.sl .q.o{opacity:0;transform:translateY(12px)}
+.sl button{position:absolute;top:50%;background:none;border:0;cursor:pointer;color:var(--bd);width:56px;height:30px;transition:transform .4s var(--ez)}
+.sl button svg{width:100%;height:100%}.sl .pv{left:4vw}.sl .nx{right:4vw}.sl .pv:hover{transform:translateX(-8px)}.sl .nx:hover{transform:translateX(8px)}
+.sl .dots{display:flex;justify-content:center;gap:10px;margin-top:40px}.sl .dots i{width:6px;height:6px;border-radius:50%;background:#ddd;transition:background .3s}.sl .dots i.on{background:var(--bd)}
 /* contact */
-.ct{text-align:center}
-.ct h2{font-size:clamp(40px,6vw,86px)}
-.ct p.l{max-width:520px;margin:26px auto 0;color:var(--mut)}
-form{max-width:640px;margin:56px auto 0;text-align:left;display:grid;gap:26px}
-form label{display:block;font-size:11.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--mut)}
-form input,form textarea{width:100%;margin-top:8px;border:0;border-bottom:1px solid #c9bbb7;background:none;padding:10px 0;font:300 18px Jost,sans-serif;color:var(--ink);outline:0;border-radius:0;transition:border-color .3s}
-form input:focus,form textarea:focus{border-bottom-color:var(--bd)}
-form textarea{min-height:120px;resize:vertical}
-.r2{display:grid;grid-template-columns:1fr 1fr;gap:30px}
-form .btn{justify-self:start;margin-top:10px}
+.mq{overflow:hidden;padding:110px 0 70px;white-space:nowrap}
+.mq div{display:inline-flex;animation:mq 26s linear infinite}
+.mq span{font:400 clamp(56px,8.6vw,132px)/1 Syne,sans-serif;letter-spacing:-.035em;padding-right:.9em}
+@keyframes mq{to{transform:translateX(-50%)}}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:6vw;padding:0 4vw 130px;align-items:center}
+.ct form{max-width:520px}
+.ct h3{font:700 12px/1.4 Syne,sans-serif;margin-bottom:12px;max-width:460px}.ct .s{font-size:11px;color:#6b6264;margin-bottom:34px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.ct label{display:block;font-size:11px;margin-top:20px;color:#6b6264}.ct label small{color:var(--mut)}
+.ct input,.ct textarea{width:100%;border:0;border-bottom:1px solid #8d8484;background:none;padding:8px 0;font:400 14px Syne,sans-serif;color:var(--ink);outline:0;border-radius:0;transition:border-color .3s}
+.ct input:focus,.ct textarea:focus{border-bottom-color:var(--bd)}.ct textarea{height:84px;resize:vertical}
+.ct button{margin-top:26px;background:none;border:0;color:var(--bd);font:600 12px Syne,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.ct .c{justify-self:end;width:min(100%,520px);aspect-ratio:1;border-radius:50%;overflow:hidden}
+.ct .c img{width:100%;height:100%;object-fit:cover;transition:transform 1.6s var(--ez)}.ct .c:hover img{transform:scale(1.06)}
 /* footer */
-footer{background:var(--bd2);color:#e9d6da;padding:70px 32px 34px;text-align:center}
-footer .logo{color:#fff;display:block;margin-bottom:18px}
-footer p{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#cfaab2}
-footer .mail{display:inline-block;margin-top:22px;font:italic 400 22px 'Cormorant Garamond',serif;color:#fff;border-bottom:1px solid rgba(255,255,255,.4);transition:border-color .3s}
-footer .mail:hover{border-color:#fff}
-footer small{display:block;margin-top:46px;font-size:12px;color:#a98089;letter-spacing:.06em}
+footer{padding:50px 4vw 56px;display:flex;justify-content:space-between;gap:30px;font-size:10.5px;line-height:1.7;text-transform:uppercase;border-top:0}
+footer b{display:block;color:var(--bd);font:800 34px/.9 Syne,sans-serif;letter-spacing:-.04em;text-transform:none;margin-bottom:16px}
+footer p+p{margin-top:12px}footer .m{text-transform:none;text-decoration:underline;text-underline-offset:2px}
+footer .fr{text-align:right;font-size:12px;text-transform:none}
 /* reveal */
-.rv{opacity:0;transform:translateY(40px);transition:opacity 1.1s var(--ez),transform 1.2s var(--ez);transition-delay:var(--d,0s)}
+.rv{opacity:0;transform:translateY(36px);transition:opacity 1.1s var(--ez),transform 1.2s var(--ez);transition-delay:var(--d,0s)}
 .rv.in{opacity:1;transform:none}
+.mr a.rv,.strip i.rv{transform:translateY(60px) scale(.97)}.mr a.rv.in,.strip i.rv.in{transform:none}
 @media(max-width:900px){
- section{padding:84px 22px}.two,.ab{grid-template-columns:1fr;gap:46px}.grid{grid-template-columns:1fr;gap:34px}
- .tl div{grid-template-columns:1fr;gap:6px}.sh{flex-direction:column;align-items:start}.r2{grid-template-columns:1fr}
- nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);flex-direction:column;align-items:center;gap:20px;padding:26px;border-bottom:1px solid var(--line)}
- nav.o{display:flex}.mb{display:block;position:absolute;right:22px;top:26px;background:none;border:0;font:400 12px Jost;letter-spacing:.2em;text-transform:uppercase;color:var(--bd)}
- .hw{padding:22px 20px 16px}.logo{font-size:20px}.hero{padding:50px 22px 80px}
+ #nav{padding:14px 12px}#nav nav{display:none;position:fixed;inset:0;background:var(--bd);flex-direction:column;justify-content:center;align-items:center;gap:26px;font-size:30px;mix-blend-mode:normal;color:#fff;pointer-events:auto}#nav nav.o{display:flex}
+ #mb{display:block;margin-left:auto;position:relative;z-index:60;pointer-events:auto;background:none;border:0;color:#fff;font:500 14px Syne;mix-blend-mode:difference}
+ #nav .so{display:none}.strip{height:46vw}.wm{top:60px}.mr{height:44vw}.mr a:nth-child(n+4){display:none}
+ .intro,.what,.ab,.ct{grid-template-columns:1fr}.intro{padding:80px 20px}.what{padding:70px 20px}.ab .im{min-height:420px}.cl{grid-template-columns:1fr}.pj{padding:0}
+ .what ul{margin-top:40px}.ct .c{justify-self:center;margin-top:50px}.sl button{top:auto;bottom:50px}.sl .pv{left:20px}.sl .nx{right:20px}footer{flex-direction:column}footer .fr{text-align:left}
 }
-@media(max-width:520px){.grid{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.scrl{animation:none}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.mq div{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<a class="skip" href="#inhoud">Ga naar inhoud</a>
-<header id="hd"><div class="hw"><a class="logo" href="#home">dylanprotasi</a><button class="mb" id="mb" aria-label="Menu">Menu</button>
-<nav id="nv"><a href="#home">Home</a><a href="#doen">Wat ik doe</a><a href="#over">Over mij</a><a href="#werk">Portfolio</a><a href="#cv">Ervaring</a><a href="#contact">Contact</a></nav></div></header>
-<main id="inhoud">
-<section class="hero" id="home"><div class="w">
-<p class="eb rv">Marketing &nbsp;/&nbsp; Content &nbsp;/&nbsp; Fashion</p>
-<p class="k rv" style="--d:.1s">Elk merk verdient een <em>verhaal</em> dat klopt, van het eerste idee tot het laatste beeld.</p>
-<p class="sub rv" style="--d:.25s">Ik ben Dylan Protasi. Via stages bij een modemerk en een filmdistributeur leerde ik hoe sterke content, slimme campagnes en een scherp oog voor doelgroepen samen een merk laten leven.</p>
-<a class="btn rv" style="--d:.4s" href="#werk">Bekijk projecten</a><span class="scrl"></span></div></section>
+<div id="nav"><nav id="nv"><a href="#home" class="on">Home</a><a href="#doen">Wat ik doe</a><a href="#over">Over mij</a><a href="#werk">Portfolio</a><a href="#contact">Contact</a></nav><button id="mb">Menu</button><div class="so"><a href="mailto:dylan.protasi@gmail.com" aria-label="E-mail">E-mail</a></div></div>
+<main>
+<section class="hero" id="home"><div class="strip" id="strip"></div><div class="wm"><b>Dylan<br>Protasi</b><span>Marketing &amp; Content</span></div><div class="mos" id="mos"></div></section>
 
-<section id="doen"><div class="w two">
-<div class="rv"><p class="eb">Wat ik doe</p><h2>Ideeën die<br>blijven hangen</h2><a class="btn" href="#werk">Mijn werk</a></div>
-<ul class="svc">
-<li class="rv"><b>01</b><div><span>Contentcreatie &amp; social media</span><small>Posts, carrousels en shoots die passen bij het merk.</small></div></li>
-<li class="rv" style="--d:.06s"><b>02</b><div><span>Video-editing &amp; trailers</span><small>Van filmtrailers tot social video, gemonteerd in CapCut en Premiere Pro.</small></div></li>
-<li class="rv" style="--d:.12s"><b>03</b><div><span>Grafisch ontwerp</span><small>Visuals, logo's en lay-out in Photoshop en InDesign.</small></div></li>
-<li class="rv" style="--d:.18s"><b>04</b><div><span>Campagnes &amp; strategie</span><small>Concept, doelgroepanalyse en Meta Ads van idee tot uitvoering.</small></div></li>
-<li class="rv" style="--d:.24s"><b>05</b><div><span>Eventconcepten &amp; PR</span><small>Persmomenten, content op locatie en verhalen die media willen brengen.</small></div></li>
-</ul></div></section>
+<section class="intro"><div class="l"><p class="rv">Ik ben Dylan Protasi en werk met merken in fashion, lifestyle en film.</p><p class="rv" style="--d:.1s">Mijn overtuiging is simpel: elk merk, elke collectie en elk verhaal verdient een authentiek en stijlvol verhaal.</p></div>
+<div class="r"><p class="rv" style="--d:.2s">Met persoonlijke content en campagnes werk ik voor merken van alle groottes, van een Belgisch modemerk tot een filmdistributeur. Mijn aanpak combineert creatief denken, inzicht in de doelgroep en een scherp oog voor detail, van het eerste idee tot het laatste beeld. Elk project krijgt de aandacht die het verdient, of ik nu alleen werk of in een team.</p></div></section>
 
-<section id="over"><div class="w ab">
-<div class="ph rv"><img src="img/ab1.jpg" alt="Dylan Protasi" loading="lazy"></div>
-<div class="rv" style="--d:.15s"><p class="eb">Over mij</p><h2>Dylan</h2>
-<p>Ik ben een creatieve en leergierige jongen met een passie voor media, fashion en de filmindustrie.</p>
-<p>Ik hou me vooral bezig met grafisch ontwerp, conceptontwikkeling en video-editing. Ik combineer creatief denken met een scherp inzicht in doelgroepgericht werken, zowel zelfstandig als in teamverband.</p>
-<p>Ik studeerde Media &amp; Entertainment Business aan Thomas More en volg nu Communicatie met afstudeerrichting PR &amp; Reputation Management. Daarnaast werk ik al jaren in de fashion retail.</p>
-<a class="btn" href="#contact">Laten we praten</a></div></div></section>
+<section class="what" id="doen"><div class="ph rv"><img src="img/r4.jpg" alt="" loading="lazy"></div>
+<div class="tx"><h2 class="rv">Wat ik doe</h2><ul class="rv" style="--d:.1s"><li>Contentcreatie en social media</li><li>Video-editing en trailers</li><li>Grafisch ontwerp</li><li>Campagnes en strategie</li><li>Meta Ads</li><li>Eventconcepten en PR</li><li>Conceptontwikkeling</li></ul><a class="ul rv" href="#werk" style="--d:.2s">Bekijk mijn projecten en opdrachtgevers</a></div></section>
 
-<section id="werk" style="padding-top:60px"><div class="w">
-<div class="sh rv"><div><p class="eb">Portfolio</p><h2>Geselecteerd werk</h2></div><p>Echte opdrachten en stages, aangevuld met fictieve campagnes en schoolopdrachten. Klik een project open voor het hele verhaal.</p></div>
-<div class="grp rv">Opdrachten en stages</div>
-<div class="grid" id="g1"></div>
-<div class="grp rv">Fictief werk en schoolopdrachten</div>
-<div class="grid" id="g2"></div>
-</div></section>
+<section class="ab" id="over"><div class="t"><h2 class="rv" style="color:#fff">Over Dylan</h2><a class="ul rv" href="#contact">Laten we praten</a>
+<div class="cols rv"><p>Dylan studeerde Media &amp; Entertainment Business aan Thomas More en volgt nu Communicatie met afstudeerrichting PR &amp; Reputation Management. Zijn weg in marketing en media begon met een passie voor fashion en film, aangevuld met stages bij Hampton Bays en Kinepolis Film Distribution.</p><p>Naast zijn studies werkt hij als sales student in de fashion retail, waar hij dagelijks leert wat klanten aanspreekt. Hij werkt met Adobe Photoshop en InDesign, monteert in CapCut en Premiere Pro en spreekt Nederlands, Engels en Frans.</p></div></div>
+<div class="im"><img src="img/ab1.jpg" alt="Dylan Protasi" loading="lazy"></div></section>
 
-<section id="cv"><div class="w"><p class="eb rv">Ervaring</p><h2 class="rv">Waar ik werkte</h2>
-<div class="tl">
-<div class="rv"><b>2026</b><strong>Kinepolis Film Distribution</strong><p>Stage als marketing assistent: trailers monteren, marketingstrategie en content calendars.</p></div>
-<div class="rv"><b>2026</b><strong>Hampton Bays</strong><p>Stage bij een Belgisch modemerk: socials, Meta Ads, shoots en catalogi.</p></div>
-<div class="rv"><b>2025</b><strong>PINKO</strong><p>Dagstage tijdens een trunk show in Brussel, waar ik de content van de show opnam.</p></div>
-<div class="rv"><b>Sinds 2024</b><strong>The Fashion Store</strong><p>Sales student, dagelijks in contact met klanten en trends.</p></div>
-<div class="rv"><b>2023 tot 2026</b><strong>Thomas More Hogeschool</strong><p>Bachelor Media &amp; Entertainment Business, nu Communicatie (PR &amp; Reputation Management).</p></div>
-</div></div></section>
+<section class="pf" id="werk"><div class="h rv"><h2 style="padding-left:14px">Portfolio</h2><a class="ul" href="#waarom" style="padding-right:14px">Wat ik leerde</a></div><div class="cl" id="cl"></div></section>
 
-<section class="ct" id="contact"><div class="w">
-<p class="eb rv">Contact</p><h2 class="rv">Laten we samenwerken</h2>
-<p class="l rv">Op zoek naar iemand voor marketing, content of fashion? Laat een bericht achter en ik antwoord snel.</p>
-<form class="rv" id="fm"><div class="r2"><label>Naam<input name="n" required autocomplete="name"></label><label>E-mail<input type="email" name="e" required autocomplete="email"></label></div>
-<label>Bericht<textarea name="m" required></textarea></label><button class="btn f" type="submit">Verstuur bericht</button></form>
-</div></section>
+<section class="sl" id="waarom"><div class="who rv" id="who"></div><div class="q rv" id="qq"></div><div class="dots" id="dots"></div>
+<button class="pv" id="pv" aria-label="Vorige"><svg viewBox="0 0 56 30" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M55 15H2M14 3L2 15l12 12"/></svg></button><button class="nx" id="nx" aria-label="Volgende"><svg viewBox="0 0 56 30" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 15h53M42 3l12 12-12 12"/></svg></button></section>
+
+<section id="contact"><div class="mq" aria-hidden="true"><div><span>Laten we praten</span><span>Laten we praten</span><span>Laten we praten</span><span>Laten we praten</span></div></div>
+<div class="ct"><form id="fm"><h3 class="rv">Op zoek naar iemand voor marketing, content of fashion? Of een vraag over een project?</h3><p class="s rv">Laat wat info achter en ik neem snel contact met je op.</p>
+<div class="f2 rv"><label>Voornaam <small>(verplicht)</small><input name="a" required autocomplete="given-name"></label><label>Achternaam <small>(verplicht)</small><input name="b" required autocomplete="family-name"></label></div>
+<label class="rv">E-mail <small>(verplicht)</small><input type="email" name="e" required autocomplete="email"></label><label class="rv">Bericht <small>(verplicht)</small><textarea name="m" required></textarea></label><button type="submit">Verstuur bericht</button></form>
+<div class="c rv"><img src="img/xp3.jpg" alt="" loading="lazy"></div></div></section>
 </main>
-<footer><a class="logo" href="#home">dylanprotasi</a><p>Marketing &nbsp;/&nbsp; Content &nbsp;/&nbsp; Fashion</p><p style="margin-top:8px">Liedekerke, België</p>
-<a class="mail" href="mailto:dylan.protasi@gmail.com">dylan.protasi@gmail.com</a>
-<small>&copy; 2026 Dylan Protasi. Fictieve campagnes zijn conceptwerk zonder commerciële intentie.</small></footer>
+<footer><div><b>Dylan<br>Protasi</b><p>Marketing / Content / Fashion</p><p>Liedekerke, Belgi&euml;</p><p><a class="m" href="mailto:dylan.protasi@gmail.com">dylan.protasi@gmail.com</a></p></div>
+<div class="fr"><p>Fictieve campagnes zijn conceptwerk zonder commerci&euml;le intentie.</p><p>&copy; 2026 Dylan Protasi</p></div></footer>
 <script>
 (function(){
-var A=[['kinepolis','Kinepolis Film Distribution','Stage, marketing'],['hampton','Hampton Bays','Stage, modemerk'],['pinko','Pinko','Dagstage, trunk show'],['ida','Ida Corner','Klantopdracht, naamlogo'],['disney','Disney Winter Village','Bachelorproef, concept'],['fifth','The Fifth','Eigen magazine']],
-B=[['rhode','Rhode Peptide Lip Boost','Fictieve campagne'],['rhode-xmas','Rhode Christmas Edit','Fictieve campagne'],['ioan','IOAN Sun Set 50','Fictieve campagne'],['lipton','Lipton Ice Tea Sparkling','Instagram carrousel']];
-function fill(id,L){var g=document.getElementById(id);L.forEach(function(x,i){var a=document.createElement('a');a.className='it rv';a.href='index.html#/'+x[0];a.style.setProperty('--d',(i%2)*.1+'s');a.innerHTML='<div class="im"><img loading="lazy" alt="" src="img/bn-'+x[0]+'.jpg"></div><h3>'+x[1]+'</h3><span>'+x[2]+'</span>';g.appendChild(a)})}
-fill('g1',A);fill('g2',B);
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -5% 0px'});
+var M={"top": [["m2", 0.8], ["xm1", 0.747], ["tm", 1.5], ["xp3", 1.0], ["spr", 0.747]], "rows": [[["lp1", 0.8], ["xm2", 1.339], ["r3", 1.339], ["pks_p", 0.562], ["m3", 0.562]], [["rc2", 0.8], ["ab2", 0.75], ["xp1", 1.0], ["xm3", 1.339], ["adv", 0.8]], [["ic1", 1.0], ["m1", 0.558], ["xc3", 1.0], ["lig", 1.791], ["xp7", 1.0], ["fifth-cover", 0.707]]]},PJ=[["kinepolis", "Kinepolis Film Distribution", "dwq", 0.562], ["hampton", "Hampton Bays", "m2", 0.8], ["pinko", "Pinko", "pks_p", 0.562], ["ida", "Ida Corner", "ic1", 1.0], ["rhode", "Rhode Peptide Lip Boost", "r6", 0.747], ["fifth", "The Fifth", "fifth-cover", 0.707], ["rhode-xmas", "Rhode Christmas Edit", "xm1", 0.747], ["ioan", "IOAN Sun Set 50", "adv", 0.8], ["disney", "Disney Winter Village", "bn-disney", 1.778], ["lipton", "Lipton Ice Tea Sparkling", "lp1", 0.8]],SL=[['Kinepolis Film Distribution, stage marketing','Bij Kinepolis Film Distribution monteerde ik trailers, werkte ik mee aan marketingstrategie en bouwde ik content calendars op. Ik leerde hoe een film zijn publiek vindt: met het juiste beeld, op het juiste moment, in de juiste toon.'],['Hampton Bays, stage bij een modemerk','Bij Hampton Bays draaide alles rond een merk dat zijn eigen verhaal vertelt. Ik werkte aan socials, Meta Ads, shoots en catalogi en ging mee op bezoek bij B2B-klanten. Zo zag ik hoe content en verkoop elkaar versterken.'],['Pinko, dagstage tijdens een trunk show','Tijdens een trunk show van Pinko in Brussel filmde ik de volledige show. Snel schakelen, scherp kijken en meteen content maken die de sfeer van het moment vasthoudt.'],['The Fashion Store, sales student','Elke dag in de winkel leert me wat klanten echt aanspreekt: wat ze zoeken, wat hen overtuigt en waarom ze terugkomen. Die kennis neem ik mee in elk concept dat ik schrijf.'],['Fictieve campagnes voor Rhode, IOAN en Lipton','Mijn fictieve campagnes zijn mijn speeltuin. Daar test ik concepten, beeldtaal en strategie, zonder commerci\u00eble intentie maar met het oog op echte merken.']];
+function el(t,c){var e=document.createElement(t);if(c)e.className=c;return e}
+// hero strip + mosaic
+var st=document.getElementById('strip');M.top.forEach(function(x,i){var f=el('i','rv');f.style.setProperty('--r',x[1]);f.style.setProperty('--d',i*.07+'s');f.innerHTML='<img src="img/'+x[0]+'.jpg" alt="">';st.appendChild(f)});
+var mo=document.getElementById('mos');M.rows.forEach(function(r,ri){var d=el('div','mr');r.forEach(function(x,i){var a=el('a','rv');a.href='#werk';a.style.setProperty('--r',x[1]);a.style.setProperty('--d',i*.08+'s');a.innerHTML='<img loading="lazy" src="img/'+x[0]+'.jpg" alt="">';d.appendChild(a)});mo.appendChild(d)});
+// portfolio masonry (3 kolommen, kortste kolom eerst)
+var cl=document.getElementById('cl'),cols=[el('div'),el('div'),el('div')],hs=[0,0,0],n=innerWidth<900?1:3;if(n===1)cols=[cols[0]];cols.forEach(function(c){cl.appendChild(c)});
+PJ.forEach(function(p,i){var k=hs.indexOf(Math.min.apply(null,hs.slice(0,cols.length)));var a=el('a','pj rv');a.href='index.html#/'+p[0];a.style.setProperty('--d',(i%3)*.08+'s');a.innerHTML='<div class="im"><img loading="lazy" src="img/'+p[2]+'.jpg" alt="" style="aspect-ratio:'+p[3]+'"></div><span>'+p[1]+'</span>';cols[k].appendChild(a);hs[k]+=1/p[3]+.12});
+// reveal
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08,rootMargin:'0px 0px -4% 0px'});
 document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
-var hd=document.getElementById('hd'),ly=0;addEventListener('scroll',function(){var y=scrollY;hd.classList.toggle('sc',y>10);hd.classList.toggle('hd',y>ly&&y>300&&!nv.classList.contains('o'));ly=y},{passive:true});
-var nv=document.getElementById('nv'),mb=document.getElementById('mb');mb.addEventListener('click',function(){nv.classList.toggle('o')});nv.addEventListener('click',function(e){if(e.target.tagName==='A')nv.classList.remove('o')});
+// slider
+var si=0,qq=document.getElementById('qq'),who=document.getElementById('who'),dots=document.getElementById('dots');SL.forEach(function(){dots.appendChild(el('i'))});
+function show(i,first){si=(i+SL.length)%SL.length;function s(){who.textContent=SL[si][0];qq.textContent=SL[si][1];[].forEach.call(dots.children,function(d,j){d.classList.toggle('on',j===si)});qq.classList.remove('o')}if(first){s();return}qq.classList.add('o');setTimeout(s,350)}
+show(0,true);document.getElementById('pv').onclick=function(){show(si-1)};document.getElementById('nx').onclick=function(){show(si+1)};
+// nav
+var nv=document.getElementById('nv'),mb=document.getElementById('mb');mb.onclick=function(){nv.classList.toggle('o');mb.textContent=nv.classList.contains('o')?'Sluit':'Menu'};nv.onclick=function(e){if(e.target.tagName==='A'){nv.classList.remove('o');mb.textContent='Menu'}};
 var L=[].slice.call(nv.querySelectorAll('a')),S=L.map(function(a){return document.querySelector(a.getAttribute('href'))});
-addEventListener('scroll',function(){var y=scrollY+140,k=0;S.forEach(function(s,i){if(s.offsetTop<=y)k=i});L.forEach(function(a,i){a.classList.toggle('on',i===k)})},{passive:true});
-document.getElementById('fm').addEventListener('submit',function(e){e.preventDefault();var f=e.target;location.href='mailto:dylan.protasi@gmail.com?subject='+encodeURIComponent('Bericht van '+f.n.value)+'&body='+encodeURIComponent(f.m.value+'\n\n'+f.n.value+'\n'+f.e.value)});
+addEventListener('scroll',function(){var y=scrollY+200,k=0;S.forEach(function(s,i){if(s.offsetTop<=y)k=i});L.forEach(function(a,i){a.classList.toggle('on',i===k)});st.style.transform='translateY('+Math.min(scrollY*.12,40)+'px)'},{passive:true});
+document.getElementById('fm').addEventListener('submit',function(e){e.preventDefault();var f=e.target;location.href='mailto:dylan.protasi@gmail.com?subject='+encodeURIComponent('Bericht van '+f.a.value+' '+f.b.value)+'&body='+encodeURIComponent(f.m.value+'\n\n'+f.a.value+' '+f.b.value+'\n'+f.e.value)});
 })();
 </script>
 </body>
